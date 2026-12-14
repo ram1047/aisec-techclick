@@ -417,7 +417,9 @@ export function renderDocument({
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="${esc(canonicalUrl)}" />
-  <meta name="theme-color" content="#0B1324" />
+  <link rel="alternate" hreflang="en-IN" href="${esc(canonicalUrl)}" />
+  <link rel="alternate" hreflang="x-default" href="${esc(canonicalUrl)}" />
+  <meta name="theme-color" content="#050816" />
 
   <!-- Open Graph & Twitter -->
   <meta property="og:type" content="website" />
@@ -425,18 +427,18 @@ export function renderDocument({
   <meta property="og:title" content="${esc(fullTitle)}" />
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonicalUrl)}" />
-  <meta property="og:image" content="${SITE.baseUrl}${SITE.logoFullPath}" />
+  <meta property="og:image" content="${SITE.baseUrl}/img/ai-security-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(fullTitle)}" />
   <meta name="twitter:description" content="${esc(description)}" />
-  <meta name="twitter:image" content="${SITE.baseUrl}${SITE.logoFullPath}" />
+  <meta name="twitter:image" content="${SITE.baseUrl}/img/ai-security-hero.jpg" />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
 
   <script src="/assets/theme-init.js"></script>
-  <link rel="stylesheet" href="/assets/design-system.css" />
+  <link rel="stylesheet" href="/assets/design-system.css?v=20261215" />
   <script type="application/ld+json">${JSON.stringify(schemas)}</script>
   <script defer src="${SITE.statsScript}"></script>
 </head>

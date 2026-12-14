@@ -108,12 +108,12 @@ register('/enquiry/', buildEnquiryPage());
 // 404
 register('/404.html', buildNotFoundPage(), false);
 
-// 4. Generate sitemap.xml & robots.txt
-const today = new Date().toISOString().slice(0, 10);
+// 4. Generate sitemap.xml, robots.txt & llms.txt
+const nowIst = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().replace(/\.\d{3}Z$/, '+05:30');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${builtRoutes
-  .map((r) => `  <url><loc>${SITE.baseUrl}${r}</loc><lastmod>${today}</lastmod></url>`)
+  .map((r) => `  <url><loc>${SITE.baseUrl}${r}</loc><lastmod>${nowIst}</lastmod></url>`)
   .join('\n')}
 </urlset>
 `;
@@ -126,4 +126,32 @@ Sitemap: ${SITE.baseUrl}/sitemap.xml
 `;
 fs.writeFileSync(path.join(DIST, 'robots.txt'), robots, 'utf8');
 
-console.log(`Built ${builtRoutes.length} indexable routes (${COURSES.length} courses, ${LABS.length} labs, ${ALL_BLOGS.length} blog posts) + 404.html + sitemap.xml + robots.txt into dist/`);
+const llmsTxt = `# ${SITE.name} (${SITE.baseUrl})
+> Hands-on AI & LLM Security training academy by ${SITE.orgName} (${SITE.location}).
+> Covers OWASP LLM Top 10 2026, OWASP Agentic Top 10 (ASI01-ASI10), MITRE ATLAS, MCP Security, RAG Defense, AI SOC, CompTIA SecAI+, NIST AI RMF, and ISO/IEC 42001.
+
+## Core Hubs
+- Home: ${SITE.baseUrl}/
+- All Courses (${COURSES.length}): ${SITE.baseUrl}/courses/
+- Master Syllabus & PDFs: ${SITE.baseUrl}/syllabus/
+- AI Security Certifications: ${SITE.baseUrl}/certifications/
+- Interactive AI Attack Simulators (8 Modules): ${SITE.baseUrl}/simulator/
+- 25 NovaFin Bank Guided Labs: ${SITE.baseUrl}/labs/
+- Career Roadmaps: ${SITE.baseUrl}/roadmaps/
+- Top 50 Interview Q&A: ${SITE.baseUrl}/interview-qa/
+- AI Security Blog (${ALL_BLOGS.length} Guides): ${SITE.baseUrl}/blog/
+- Infographics Gallery: ${SITE.baseUrl}/infographics/
+- AI SOC Services (B2B): ${SITE.baseUrl}/ai-soc-services/
+- Placement Assistance: ${SITE.baseUrl}/placement/
+- Student Support: ${SITE.baseUrl}/support/
+- Training Enquiry: ${SITE.baseUrl}/enquiry/
+
+## Courses
+${COURSES.map((c) => `- ${c.code}: ${c.title} — ${SITE.baseUrl}/courses/${c.slug}/`).join('\n')}
+
+## Sitemap
+- XML Sitemap (${builtRoutes.length} URLs): ${SITE.baseUrl}/sitemap.xml
+`;
+fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');
+
+console.log(`Built ${builtRoutes.length} indexable routes (${COURSES.length} courses, ${LABS.length} labs, ${ALL_BLOGS.length} blog posts) + 404.html + sitemap.xml + robots.txt + llms.txt into dist/`);

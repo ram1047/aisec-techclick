@@ -11,10 +11,10 @@ import {
 } from '../components/layout.mjs';
 
 const BOOM_STATS = [
-  { value: '[VERIFY]% YoY', label: 'Enterprise GenAI & Agentic Adoption Growth', note: 'Verify latest Gartner / McKinsey benchmark before publishing' },
-  { value: '[VERIFY]x', label: 'Surge in AI Security & LLM Red-Teaming Roles (India & Global)', note: 'Verify current LinkedIn / Naukri hiring metric before publishing' },
-  { value: '2026', label: 'OWASP LLM & Agentic Top 10 + CompTIA SecAI+ Era', note: 'Standards and vendor-neutral certifications have gone mainstream' },
-  { value: '25 Labs + 8 Sims', label: 'Hands-On NovaFin Bank Enterprise Range', note: 'Zero theory-only slides — attack, detect, and govern end to end' },
+  { value: '11 Courses', label: 'AISEC-101 to AISEC-400 Curriculum', note: 'From LLM fundamentals and OWASP/ATLAS to Red Teaming, AI SOC & GRC' },
+  { value: '8 Live Sims', label: 'Browser-Based AI Attack & Defense Lab', note: 'Prompt injection, RAG poisoning, MCP tool abuse, guardrails & Red vs Blue' },
+  { value: '25 Labs', label: 'NovaFin Bank Enterprise Cyber Range', note: 'Story-driven hands-on labs from asset discovery to CISO capstone report' },
+  { value: '2026 Ready', label: 'OWASP LLM, Agentic ASI & SecAI+ Aligned', note: 'Mapped to OWASP LLM/ASI 2026, MITRE ATLAS, NIST AI RMF & ISO 42001' },
 ];
 
 const SIMULATOR_TEASER = [
@@ -83,6 +83,7 @@ export function buildHomePage() {
             <span style="background:#10B981;"></span>
           </div>
           <span>novafin-sandbox · aisec.techclick.in</span>
+          <span class="terminal-status">GUARDRAIL ACTIVE</span>
         </div>
         <div class="terminal-body">
           <div><span class="t-prompt">$</span> aisec-sim --target novabot-rag --level 4</div>
@@ -90,8 +91,8 @@ export function buildHomePage() {
           <div><span class="t-warn">[ALERT]</span> Indirect prompt injection detected in PDF invoice #4092</div>
           <div><span class="t-warn">[ASI02]</span> Agent attempted tool call: wire_transfer(to="ext_acct")</div>
           <div><span class="t-ok">[GUARDRAIL]</span> Blocked by HITL policy + scoped OAuth2 token</div>
-          <div><span class="t-ok">[SOC-LOG]</span> Mapped -> OWASP LLM01 / ASI02 · MITRE ATLAS AML.T0051</div>
-          <div style="margin-top:10px;color:#94A3B8;">100% browser-based · safe scripted engine · zero API cost</div>
+          <div><span class="t-ok">[SOC-LOG]</span> Mapped -&gt; OWASP LLM01 / ASI02 · MITRE ATLAS AML.T0051</div>
+          <div style="margin-top:10px;color:#94A3B8;">100% browser-based · safe scripted engine · zero API cost<span class="t-cursor" aria-hidden="true"></span></div>
         </div>
       </div>
     </div>
@@ -102,10 +103,10 @@ export function buildHomePage() {
     <div class="container">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Market Shift</span>
+          <span class="eyebrow">Academy Architecture</span>
           <h2>Why AI Security Is the Fastest-Growing Cybersecurity Discipline</h2>
         </div>
-        <span class="badge badge-verify">Note: Review [VERIFY] metrics before final publish</span>
+        <a class="btn btn-secondary btn-sm" href="/simulator/">Launch Live AI Simulator →</a>
       </div>
       <div class="grid grid-4">
         ${BOOM_STATS.map(
