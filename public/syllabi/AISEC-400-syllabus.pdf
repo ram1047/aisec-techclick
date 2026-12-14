@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4286 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AISEC-400: Capstone: Secure & Red-Team a Full AI App End to End) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Capstone  |  Duration: 20 Hours \(4 Weeks\)  |  Modes: Self-Paced, Live Instructor-Led, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Bring every skill together on NovaFin Bank's production-like AI suite \(customer RAG) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (chatbot + internal MCP agent\): threat model, red-team, deploy guardrails & SIEM) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (detections, complete governance docs, and defend your capstone report.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: Completion of core AISEC-200/300 track or equivalent practitioner) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td (experience.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 580 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 574 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 558 Td (Phase 1: Architecture Review & Threat Model) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Full asset inventory, AI-BOM, and OWASP LLM/ASI + ATLAS mapping) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Prioritizing crown-jewel banking workflows) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 519 Td (Phase 2: Offensive Red Team & Exploit Verification) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 506 Td (- Manual + automated probing across prompt, RAG, and MCP layers) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Documenting reproducible PoCs inside the NovaFin sandbox) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 480 Td (Phase 3: Hardening, Guardrails & SOC Detections) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 467 Td (- Implementing least-privilege agent tools, vector ACLs, and runtime filters) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Validating detection rules and IR runbooks against replay attacks) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 441 Td (Phase 4: Executive & GRC Sign-Off) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- NIST AI RMF risk register & ISO 42001 gap summary) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 415 Td (- Final capstone report review & mock CISO briefing) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 396 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 380 Td (* Produce a portfolio-ready end-to-end AI Security Assessment & Hardening Report for) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 367 Td (interviews.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 354 Td (* Prove hands-on mastery across offensive red teaming, defensive architecture, SOC) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 341 Td (telemetry, and GRC.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 328 Td (* Defend architectural trade-offs confidently in a mock hiring-manager review.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 315 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 309 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 293 Td (All 8 TechClick Simulators, All 25 NovaFin Labs, garak / PyRIT / promptfoo, AI-BOM &) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 280 Td (NIST AI RMF Kit) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 267 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 261 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 245 Td (- Lab 25: NovaFin Bank End-to-End Capstone Assessment & Report) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 232 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 226 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 210 Td (CompTIA SecAI+ \(CY0-001\), ISACA AAISM, IAPP AIGP, CAISP) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000004598 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4734
+%%EOF

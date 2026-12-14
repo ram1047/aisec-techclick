@@ -1,0 +1,13 @@
+{
+  "name": "aisec-techclick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TechClick AI Security Academy (aisec.techclick.in) — Static site, simulators, 25 guided labs, courses, certifications, and SEO hub.",
+  "scripts": {
+    "build:pdfs": "node scripts/build-syllabi.mjs",
+    "build": "node scripts/build-syllabi.mjs && node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "deploy": "npm run build && npx -y wrangler@4 deploy"
+  }
+}

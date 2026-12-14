@@ -1,0 +1,10 @@
+# aisec.techclick.in — TechClick AI Security Academy (Static SSG on Cloudflare)
+name = "aisec-techclick"
+compatibility_date = "2026-01-01"
+account_id = "65aa28b5b1d1c233c0ab798f79342c5b"
+
+routes = [{ pattern = "aisec.techclick.in", custom_domain = true }]
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"

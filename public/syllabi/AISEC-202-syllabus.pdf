@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4637 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AISEC-202: Securing RAG & Vector Databases) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Intermediate  |  Duration: 18 Hours \(4 Weeks\)  |  Modes: Self-Paced, Live Instructor-Led, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Lock down Retrieval-Augmented Generation pipelines: stop corpus poisoning, enforce) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (document-level RBAC/ABAC on vector searches, and prevent cross-tenant embedding) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (leakage.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: AISEC-101 & AISEC-201 \(familiarity with databases and IAM concepts\).) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 587 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 571 Td (Module 1: RAG Architecture & Trust Boundaries) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 558 Td (- Ingestion, chunking, embedding models, and vector indexing) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Hybrid search \(BM25 + vector\) and reranker attack surfaces) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Where sensitive enterprise documents leak into prompts) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 519 Td (Module 2: Knowledge Base & Corpus Poisoning) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 506 Td (- Injecting adversarial chunks that hijack top-K retrieval) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- SEO-style semantic stuffing in internal wikis and ticket queues) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (- Detecting poisoned or stale documents in ingestion pipelines) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 467 Td (Module 3: Vector Database Access Control & Multi-Tenancy) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Pre-filtering vs. post-filtering ACLs in vector stores) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 441 Td (- Preventing cross-department and cross-customer data leakage) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- Metadata tampering and embedding inversion risks) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 415 Td (Module 4: Hardening Enterprise RAG End to End) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (- Signed/verified ingestion pipelines and content provenance) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- PII scrubbing prior to embedding and at response time) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 376 Td (- Auditing retrieval logs for anomalous data harvesting) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 363 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 357 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 341 Td (* Exploit and remediate RAG corpus poisoning and missing document-level ACLs.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 328 Td (* Design multi-tenant vector database schemas with strict pre-retrieval authorization.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 315 Td (* Implement ingestion hygiene, PII redaction, and provenance verification for) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 302 Td (enterprise knowledge bases.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 289 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 283 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 267 Td (TechClick RAG Poisoning Simulator, pgvector / Qdrant / Pinecone Security Patterns,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 254 Td (Presidio PII Redaction, ACL Policy Matrices) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 241 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 235 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 219 Td (- Lab 07: RAG Corpus Poisoning on NovaFin Knowledge Base) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 206 Td (- Lab 08: Enforcing Vector DB Document-Level Access Control) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 193 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 187 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 171 Td (CompTIA SecAI+ \(CY0-001\), CAISP) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000004949 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5085
+%%EOF

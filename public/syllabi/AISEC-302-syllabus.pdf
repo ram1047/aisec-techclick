@@ -1,0 +1,86 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4934 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AISEC-302: AI SOC - AI for SOC & SOC for AI) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Advanced  |  Duration: 24 Hours \(6 Weeks\)  |  Modes: Self-Paced, Live Instructor-Led, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Master both sides of modern security operations: safely using LLMs/copilots to) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (accelerate SOC triage \(AI for SOC\) and monitoring, detecting, and responding to) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (attacks against enterprise AI systems \(SOC for AI\).) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: SOC L1/L2 or SIEM experience + AISEC-102.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 587 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 571 Td (Module 1: AI for SOC - Safe Copilots & Alert Triage) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 558 Td (- Accelerating alert enrichment, KQL/SPL query drafting, and phishing triage) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Avoiding hallucinated IOCs and sensitive log leakage to public LLMs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Human verification loops and SOC automation guardrails) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 519 Td (Module 2: SOC for AI - Telemetry & Logging Architecture) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 506 Td (- What to log: prompts, completions, RAG doc IDs, tool calls, token counts, latency) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Privacy-safe logging \(hashing/redacting PII before SIEM ingestion\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (- Correlating AI gateway logs with IAM and EDR telemetry) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 467 Td (Module 3: AI Detection Engineering) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Detecting prompt-injection bursts, jailbreak sweeps, and canary triggers) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 441 Td (- Spotting anomalous agent tool sequences and token-exhaustion DoS) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- Mapping detections to OWASP LLM/ASI and MITRE ATLAS) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 415 Td (Module 4: AI Incident Response Playbooks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (- Containment: kill-switches, revoking agent tokens, rolling back poisoned RAG indexes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Forensics on non-deterministic AI incidents) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 376 Td (- Tabletop drill on a live NovaFin Bank AI breach) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 363 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 357 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 341 Td (* Design a complete telemetry and SIEM ingestion schema for LLM and agentic) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 328 Td (applications.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 315 Td (* Write high-signal detection rules for prompt injection, data exfiltration, and rogue) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 302 Td (tool execution.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 289 Td (* Execute an AI incident response playbook from triage through containment and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 276 Td (post-incident hardening.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 263 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 257 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 241 Td (TechClick AI SOC Triage Simulator, SIEM Detection Rules \(Sigma/KQL/SPL\), AI Gateway) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 228 Td (Audit Logs, AI IR Playbook Kit) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 215 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 209 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 193 Td (- Lab 17: Deploying Runtime Input/Output Guardrails) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 180 Td (- Lab 18: AI Telemetry Logging & SIEM Detection Rules) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 167 Td (- Lab 19: NovaFin AI Incident Response Playbook Drill) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 154 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 148 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 132 Td (CompTIA SecAI+ \(CY0-001\), ISACA AAISM) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000005246 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5382
+%%EOF

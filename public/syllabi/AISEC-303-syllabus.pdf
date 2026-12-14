@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4585 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AISEC-303: AI Governance, Risk & Compliance \(GRC\)) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Advanced  |  Duration: 20 Hours \(5 Weeks\)  |  Modes: Self-Paced, Live Instructor-Led, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Build practical, audit-ready AI governance programs aligned with NIST AI RMF, ISO/IEC) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (42001 \(AIMS\), the EU AI Act, and India's Digital Personal Data Protection \(DPDP\) Act.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (Prerequisites: GRC, audit, privacy, or security management background + AISEC-101/102.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 600 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 584 Td (Module 1: NIST AI Risk Management Framework \(AI RMF\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 571 Td (- Operationalizing Govern, Map, Measure, and Manage functions) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 558 Td (- Generative AI Profile controls and risk registers) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Third-party AI vendor due-diligence questionnaires) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 532 Td (Module 2: ISO/IEC 42001 - AI Management System \(AIMS\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 519 Td (- Clauses 4-10 and Annex A controls explained plainly) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 506 Td (- AI Impact Assessments \(AIIA\) and gap analysis) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Integrating ISO 42001 with existing ISO 27001 ISMS) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 480 Td (Module 3: EU AI Act & Global Regulatory Landscape) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 467 Td (- Risk tiers \(prohibited, high-risk, limited, minimal\) and GPAI obligations) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- What Indian IT/SaaS exporters must do for EU clients) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 441 Td (- Transparency, human oversight, and technical documentation) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 428 Td (Module 4: India DPDP Act & Enterprise Acceptable Use Policies) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 415 Td (- Consent, purpose limitation, and data fiduciary duties for AI training & RAG) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (- Cross-border transfer and children's data considerations) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Drafting an enforceable Enterprise GenAI & Shadow-AI Policy) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 376 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 370 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 354 Td (* Build a complete NIST AI RMF risk register and third-party AI vendor assessment.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 341 Td (* Conduct an ISO/IEC 42001 readiness gap assessment mapped to Annex A controls.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 328 Td (* Translate EU AI Act and India DPDP Act requirements into concrete engineering and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 315 Td (legal controls.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 302 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 296 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 280 Td (NIST AI RMF Playbook, ISO/IEC 42001 Gap Workbook, DPDP AI Privacy Checklist,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 267 Td (Enterprise GenAI Policy Template) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 254 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 248 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 232 Td (- Lab 23: Building NovaFin's NIST AI RMF Risk Register) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 219 Td (- Lab 24: ISO/IEC 42001 Readiness Gap Assessment) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 206 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 200 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 184 Td (ISACA AAISM, IAPP AIGP) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000004897 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5033
+%%EOF

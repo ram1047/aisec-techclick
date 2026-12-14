@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4977 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AISEC-201: Prompt Injection & Jailbreak Defense) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Intermediate  |  Duration: 20 Hours \(5 Weeks\)  |  Modes: Self-Paced, Live Instructor-Led, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Deep dive into direct, indirect, and multimodal prompt injection, system prompt) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (extraction, jailbreak taxonomy, and layered defenses that actually hold up in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (production.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: AISEC-101 & AISEC-102 \(or equivalent hands-on LLM security experience\).) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 587 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 571 Td (Module 1: Direct Prompt Injection & System Prompt Leakage) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 558 Td (- Instruction hierarchy failures \(data vs. control plane\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Role-play, encoding, payload splitting, and multilingual bypasses) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Extracting hidden system instructions and business logic) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 519 Td (Module 2: Indirect & Multimodal Prompt Injection) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 506 Td (- Hidden instructions inside emails, PDFs, webpages, and calendar invites) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Cross-prompt injection \(XPIA\) across untrusted data sources) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (- Image/OCR and audio-embedded adversarial prompts) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 467 Td (Module 3: Jailbreaks & Safety Alignment Limits) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Why RLHF/safety tuning is a speed bump, not a firewall) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 441 Td (- Multi-turn crescendo and context-stuffing attacks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- Evaluating refusal robustness systematically) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 415 Td (Module 4: Layered Defense-in-Depth Architecture) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (- Strict data/instruction separation and structured output schemas) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Input/output classifiers, canary tokens, and privilege minimization) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 376 Td (- Designing apps that remain safe even when the LLM is tricked) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 363 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 357 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 341 Td (* Demonstrate and explain direct, indirect, and multimodal prompt injections safely in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 328 Td (lab environments.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 315 Td (* Engineer defense-in-depth controls that contain blast radius when prompt filters are) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 302 Td (bypassed.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 289 Td (* Audit production system prompts and output handlers for leakage and downstream) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 276 Td (XSS/injection.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 263 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 257 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 241 Td (TechClick Prompt Injection Simulator, Indirect Injection Simulator, Guardrail Builder,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 228 Td (Canary Token Patterns) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 215 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 209 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 193 Td (- Lab 03: Direct Prompt Injection Against NovaBot) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 180 Td (- Lab 04: Indirect Prompt Injection via Poisoned Email & PDF) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 167 Td (- Lab 05: Jailbreak Stress-Testing & Guardrail Hardening) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 154 Td (- Lab 09: Improper Output Handling & XSS via LLM) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 141 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 135 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 119 Td (CompTIA SecAI+ \(CY0-001\), CAISP) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000005289 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5425
+%%EOF
