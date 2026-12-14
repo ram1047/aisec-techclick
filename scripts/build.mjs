@@ -1,18 +1,32 @@
-// Static Site Generator for aisec.techclick.in — TechClick AI Security Academy
+// Full Production Static Site Generator for aisec.techclick.in — TechClick AI Security Academy
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE } from '../src/data/site.mjs';
 import { COURSES } from '../src/data/courses.mjs';
+import { LABS } from '../src/data/labs.mjs';
+import { BLOGS_PART_1 } from '../src/data/blogs-1.mjs';
+import { BLOGS_PART_2 } from '../src/data/blogs-2.mjs';
+import { BLOGS_PART_3 } from '../src/data/blogs-3.mjs';
+
 import { buildHomePage } from '../src/pages/home.mjs';
 import { buildCoursesCatalogPage, buildCourseDetailPage, buildSyllabusHubPage } from '../src/pages/courses.mjs';
 import { buildCertificationsPage } from '../src/pages/certifications.mjs';
-import { PHASE_STUBS, buildStubPage, buildEnquiryPage, buildNotFoundPage } from '../src/pages/stubs.mjs';
+import { buildSimulatorPage } from '../src/pages/simulators.mjs';
+import { buildLabsHubPage, buildLabDetailPage } from '../src/pages/labs.mjs';
+import { buildRoadmapsPage } from '../src/pages/roadmaps.mjs';
+import { buildQaPage } from '../src/pages/qa.mjs';
+import { buildBlogIndexPage, buildBlogPostPage } from '../src/pages/blog.mjs';
+import { buildInfographicsPage } from '../src/pages/infographics.mjs';
+import { buildAiSocServicesPage, buildPlacementPage, buildSupportPage } from '../src/pages/services-placement-support.mjs';
+import { buildEnquiryPage, buildNotFoundPage } from '../src/pages/stubs.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const PUBLIC = path.join(ROOT, 'public');
+
+const ALL_BLOGS = [...BLOGS_PART_1, ...BLOGS_PART_2, ...BLOGS_PART_3];
 
 function copyDir(src, dest) {
   fs.mkdirSync(dest, { recursive: true });
@@ -36,25 +50,27 @@ function writeRoute(routePath, html) {
   fs.writeFileSync(outFile, html, 'utf8');
 }
 
-// 1. Clean dist & copy static public assets
+// 1. Clean dist & copy static public assets (fonts, logos, favicons, _headers, syllabi PDFs)
 fs.rmSync(DIST, { recursive: true, force: true });
 copyDir(PUBLIC, DIST);
 
-// 2. Copy shared CSS & JS assets
+// 2. Copy shared CSS & client JS assets
 const assetsDir = path.join(DIST, 'assets');
 fs.mkdirSync(assetsDir, { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src', 'styles', 'design-system.css'), path.join(assetsDir, 'design-system.css'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'theme-init.js'), path.join(assetsDir, 'theme-init.js'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'app.js'), path.join(assetsDir, 'app.js'));
+fs.copyFileSync(path.join(ROOT, 'src', 'client', 'simulators.js'), path.join(assetsDir, 'simulators.js'));
+fs.copyFileSync(path.join(ROOT, 'src', 'client', 'infographics.js'), path.join(assetsDir, 'infographics.js'));
 
-// 3. Build all Phase 1 pages + safe navigation stubs
+// 3. Build all production routes
 const builtRoutes = [];
-
 const register = (route, html, indexable = true) => {
   writeRoute(route, html);
   if (indexable) builtRoutes.push(route);
 };
 
+// Core Pages
 register('/', buildHomePage());
 register('/courses/', buildCoursesCatalogPage());
 for (const course of COURSES) {
@@ -62,12 +78,34 @@ for (const course of COURSES) {
 }
 register('/syllabus/', buildSyllabusHubPage());
 register('/certifications/', buildCertificationsPage());
-register('/enquiry/', buildEnquiryPage());
 
-for (const stub of PHASE_STUBS) {
-  register(stub.path, buildStubPage(stub));
+// Simulators (8 Interactive Browser Modules)
+register('/simulator/', buildSimulatorPage());
+
+// 25 NovaFin Bank Guided Labs
+register('/labs/', buildLabsHubPage());
+for (const lab of LABS) {
+  register(`/labs/${lab.slug}/`, buildLabDetailPage(lab));
 }
 
+// Roadmaps & Top 50 Q&A
+register('/roadmaps/', buildRoadmapsPage());
+register('/interview-qa/', buildQaPage());
+
+// Blog (Index + 30 Full SEO Guides)
+register('/blog/', buildBlogIndexPage(ALL_BLOGS));
+for (const post of ALL_BLOGS) {
+  register(`/blog/${post.slug}/`, buildBlogPostPage(post, ALL_BLOGS));
+}
+
+// Infographics (20 SVG/PNG), B2B AI SOC Services, Placement, Support, Enquiry
+register('/infographics/', buildInfographicsPage());
+register('/ai-soc-services/', buildAiSocServicesPage());
+register('/placement/', buildPlacementPage());
+register('/support/', buildSupportPage());
+register('/enquiry/', buildEnquiryPage());
+
+// 404
 register('/404.html', buildNotFoundPage(), false);
 
 // 4. Generate sitemap.xml & robots.txt
@@ -88,4 +126,4 @@ Sitemap: ${SITE.baseUrl}/sitemap.xml
 `;
 fs.writeFileSync(path.join(DIST, 'robots.txt'), robots, 'utf8');
 
-console.log(`Built ${builtRoutes.length} routes + 404.html + sitemap.xml + robots.txt into dist/`);
+console.log(`Built ${builtRoutes.length} indexable routes (${COURSES.length} courses, ${LABS.length} labs, ${ALL_BLOGS.length} blog posts) + 404.html + sitemap.xml + robots.txt into dist/`);

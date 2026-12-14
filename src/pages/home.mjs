@@ -45,9 +45,9 @@ const ROADMAPS_PREVIEW = [
 ];
 
 const BLOG_PREVIEW = [
-  { category: 'Frameworks', readTime: '8 min read', title: 'OWASP Top 10 for LLM Applications 2026 Explained for Security Engineers', summary: 'A plain-English breakdown of every LLM risk category with real enterprise controls and NovaFin lab tie-ins.', href: '/blog/' },
-  { category: 'Agentic AI', readTime: '7 min read', title: 'OWASP Agentic Top 10 (ASI01–ASI10) & MCP Tool Poisoning', summary: 'Why giving an LLM tool-calling powers turns prompt injection into remote action execution — and how to contain it.', href: '/blog/' },
-  { category: 'Certifications', readTime: '6 min read', title: 'CompTIA SecAI+ vs ISACA AAISM vs IAPP AIGP — Which Cert Fits Your Career?', summary: 'Side-by-side comparison for Indian and global cybersecurity engineers, managers, and GRC professionals.', href: '/blog/' },
+  { category: 'Frameworks', readTime: '8 min read', title: 'OWASP Top 10 for LLM Applications 2026 Explained for Security Engineers', summary: 'A plain-English breakdown of every LLM risk category with real enterprise controls and NovaFin lab tie-ins.', href: '/blog/owasp-llm-top-10-2026-explained/' },
+  { category: 'Agentic AI', readTime: '8 min read', title: 'OWASP Top 10 for Agentic Applications 2026 (ASI01–ASI10) Explained', summary: 'Why giving an LLM tool-calling powers turns prompt injection into remote action execution — and how to contain it.', href: '/blog/owasp-agentic-top-10-2026-explained/' },
+  { category: 'Certifications', readTime: '8 min read', title: 'CompTIA SecAI+ vs ISACA AAISM vs IAPP AIGP vs CAISP: Which Cert Fits You?', summary: 'Side-by-side comparison for Indian and global cybersecurity engineers, managers, and GRC professionals.', href: '/blog/secai-plus-vs-aaism-vs-aigp-comparison/' },
 ];
 
 export function buildHomePage() {

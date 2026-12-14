@@ -95,6 +95,36 @@
   });
   if (searchInput) searchInput.addEventListener('input', applyCourseFilter);
 
+  // 5b. Top 50 Q&A Filtering & Search
+  var qaItems = Array.prototype.slice.call(document.querySelectorAll('[data-qa-item]'));
+  var qaBtns = Array.prototype.slice.call(document.querySelectorAll('[data-qa-cat]'));
+  var qaSearch = document.querySelector('[data-qa-search]');
+  var qaCount = document.querySelector('[data-qa-count]');
+  var activeQaCat = 'all';
+
+  function applyQaFilter() {
+    if (!qaItems.length) return;
+    var q = qaSearch ? qaSearch.value.trim().toLowerCase() : '';
+    var visible = 0;
+    qaItems.forEach(function (item) {
+      var cat = item.getAttribute('data-cat') || '';
+      var text = item.getAttribute('data-search') || '';
+      var okCat = activeQaCat === 'all' || cat === activeQaCat;
+      var okQ = !q || text.indexOf(q) !== -1;
+      item.style.display = okCat && okQ ? '' : 'none';
+      if (okCat && okQ) visible++;
+    });
+    if (qaCount) qaCount.textContent = visible + ' of ' + qaItems.length + ' questions shown';
+  }
+  qaBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeQaCat = btn.getAttribute('data-qa-cat') || 'all';
+      qaBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyQaFilter();
+    });
+  });
+  if (qaSearch) qaSearch.addEventListener('input', applyQaFilter);
+
   // 6. Certification Recommendation Quiz
   var quizEl = document.querySelector('[data-cert-quiz]');
   if (quizEl) {
