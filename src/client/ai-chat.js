@@ -118,11 +118,20 @@
       };
     }
 
+    // 6a. Applied AI for Infra, NetSec Ops, Excel, Business Migration & Automation (AIWORK-101 to 105)
+    if (/\b(excel|sheet|spreadsheet|vba|mis|office|business|migrate|migration|sme|owner|founder|less resource|automate|automation|no-code|nocode|n8n|zapier|infra|infrastructure|sysadmin|operation|operations|aiwork)\b/i.test(q)) {
+      return {
+        html:
+          '<strong>5 Practical Applied AI &amp; Business Courses (AIWORK-101 to 105)</strong><br/>• <strong>AIWORK-101:</strong> Practical AI for Everyday IT &amp; Infrastructure Ops<br/>• <strong>AIWORK-102:</strong> AI for Network Security &amp; Cybersecurity Ops Engineers<br/>• <strong>AIWORK-103:</strong> AI for Excel, Reporting &amp; Office Productivity<br/>• <strong>AIWORK-104:</strong> Business AI Migration (30/60/90-Day Blueprint)<br/>• <strong>AIWORK-105:</strong> Work Smart with Less Resources (No-Code AI Automation)<br/><a href="/courses/">Explore All 16 Courses →</a> · <a href="/syllabus/">Download PDFs →</a>',
+        wa: { label: 'Ask Advisor About Business / Work AI Courses', summary: rawText },
+      };
+    }
+
     // 6. Courses / Syllabus / Curriculum
     if (/\b(course|courses|syllabus|curriculum|pdf|aisec|module|modules|learn|start|beginner|fresher)\b/i.test(q)) {
       return {
         html:
-          '<strong>11 Structured Courses (AISEC-101 to AISEC-400)</strong><br/>• <strong>Foundations:</strong> AISEC-101 &amp; 102 (LLM Basics, OWASP LLM/ASI, MITRE ATLAS)<br/>• <strong>Engineering:</strong> AISEC-201 to 204 (Prompt, RAG, Agentic/MCP, AI Supply Chain)<br/>• <strong>Enterprise Defense:</strong> AISEC-301 to 304 (Red Team, AI SOC, GRC, Cloud Controls)<br/>• <strong>Capstone:</strong> AISEC-400 (End-to-End Assessment + Cert Prep)<br/><a href="/courses/">Explore Courses →</a> · <a href="/syllabus/">Download Syllabus PDFs →</a>',
+          '<strong>16 Structured Courses (2 Complete Tracks)</strong><br/>• <strong>AI Security (11 Courses):</strong> AISEC-101 to AISEC-400 (LLM, OWASP/ATLAS, Prompt, RAG, MCP, Red Team, AI SOC, GRC, Cloud)<br/>• <strong>Applied AI for Work &amp; Business (5 Courses):</strong> AIWORK-101 to 105 (IT Infra, NetSec/Cyber Ops, Excel Mastery, Business AI Migration &amp; No-Code Automation)<br/><a href="/courses/">Explore All 16 Courses →</a> · <a href="/syllabus/">Download Syllabus PDFs →</a>',
         wa: null,
       };
     }
@@ -149,7 +158,7 @@
     if (/^(hi|hello|hey|namaste|good morning|good evening|hii+)\b/i.test(q)) {
       return {
         html:
-          'Hello! 👋 Welcome to <strong>TechClick AI Security Academy</strong>. Ask me anything about our <strong>11 AI Security courses</strong>, <strong>8 browser simulators</strong>, <strong>25 NovaFin labs</strong>, <strong>certifications</strong>, or <strong>fees &amp; batches</strong> — or click below anytime to talk to a live agent on WhatsApp.',
+          'Hello! 👋 Welcome to <strong>TechClick AI Security Academy</strong>. Ask me anything about our <strong>16 courses</strong> (11 AI Security + 5 Applied AI for Infra, NetSec, Excel &amp; Business), <strong>8 browser simulators</strong>, <strong>25 NovaFin labs</strong>, <strong>certifications</strong>, or <strong>fees &amp; batches</strong> — or click below anytime to talk to a live agent on WhatsApp.',
         wa: null,
       };
     }

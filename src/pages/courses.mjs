@@ -22,21 +22,21 @@ export function buildCoursesCatalogPage() {
   <section class="section">
     <div class="container">
       ${renderBreadcrumbs(crumbs)}
-      <span class="eyebrow">11 Production-Grade Courses</span>
-      <h1>AI Security Academy <span class="text-gradient">Course Catalog</span></h1>
+      <span class="eyebrow">${COURSES.length} Production-Grade Courses</span>
+      <h1>AI Security &amp; Applied AI <span class="text-gradient">Course Catalog</span></h1>
       <p class="lead">
-        Structured progression from AI/ML security fundamentals (AISEC-101) to Red Teaming, AI SOC, Governance, Cloud Controls, and the end-to-end NovaFin Bank Capstone (AISEC-400). Available self-paced or live instructor-led. <strong>${esc(SITE.feesLabel)}.</strong>
+        11 deep AI Security courses (AISEC-101 to AISEC-400) plus 5 practical Applied AI courses (AIWORK-101 to AIWORK-105) for IT Infra, Network &amp; Cybersecurity Ops, Excel/Reporting, Business AI Migration, and No-Code Automation. <strong>${esc(SITE.feesLabel)}.</strong>
       </p>
 
       <div class="filter-bar" style="margin-top:26px;" role="region" aria-label="Filter courses">
-        <button class="filter-btn" type="button" data-course-filter="all" aria-pressed="true">All (11)</button>
-        <button class="filter-btn" type="button" data-course-filter="beginner" aria-pressed="false">Beginner (2)</button>
-        <button class="filter-btn" type="button" data-course-filter="intermediate" aria-pressed="false">Intermediate (4)</button>
-        <button class="filter-btn" type="button" data-course-filter="advanced" aria-pressed="false">Advanced (4)</button>
-        <button class="filter-btn" type="button" data-course-filter="capstone" aria-pressed="false">Capstone (1)</button>
-        <input class="search-input" type="search" data-course-search placeholder="Search by code, tool, OWASP, RAG, MCP, garak, ISO 42001..." aria-label="Search courses" />
+        <button class="filter-btn" type="button" data-course-filter="all" aria-pressed="true">All (${COURSES.length})</button>
+        <button class="filter-btn" type="button" data-course-filter="beginner" aria-pressed="false">Beginner (${COURSES.filter((c) => c.level === 'Beginner').length})</button>
+        <button class="filter-btn" type="button" data-course-filter="intermediate" aria-pressed="false">Intermediate (${COURSES.filter((c) => c.level === 'Intermediate').length})</button>
+        <button class="filter-btn" type="button" data-course-filter="advanced" aria-pressed="false">Advanced (${COURSES.filter((c) => c.level === 'Advanced').length})</button>
+        <button class="filter-btn" type="button" data-course-filter="capstone" aria-pressed="false">Capstone (${COURSES.filter((c) => c.level === 'Capstone').length})</button>
+        <input class="search-input" type="search" data-course-search placeholder="Search by code, Excel, Infra, Business, Automation, OWASP, RAG, MCP..." aria-label="Search courses" />
       </div>
-      <p data-course-count style="font-size:0.84rem;color:var(--text-muted);margin-bottom:18px;">11 of 11 courses shown</p>
+      <p data-course-count style="font-size:0.84rem;color:var(--text-muted);margin-bottom:18px;">${COURSES.length} of ${COURSES.length} courses shown</p>
 
       <div class="grid grid-3">
         ${COURSES.map((c) => renderCourseCard(c)).join('')}
@@ -54,8 +54,8 @@ export function buildCoursesCatalogPage() {
   `;
 
   return renderDocument({
-    title: 'AI Security Courses (AISEC-101 to AISEC-400)',
-    description: 'Explore all 11 hands-on AI & LLM security courses at TechClick AI Security Academy: OWASP LLM/Agentic 2026, Prompt Injection, RAG, MCP, Red Teaming (garak, PyRIT, promptfoo), AI SOC, GRC, and Cloud Guardrails.',
+    title: 'AI Security & Applied AI Courses (AISEC-101–400 & AIWORK-101–105)',
+    description: 'Explore all 16 hands-on courses at TechClick AI Security Academy: 11 AI & LLM Security courses plus 5 practical AI courses for IT Infra, Network/Cybersecurity Ops, Excel Productivity, Business AI Migration, and No-Code Automation.',
     canonicalPath: '/courses/',
     currentPath: '/courses/',
     bodyHtml,
@@ -261,8 +261,8 @@ export function buildSyllabusHubPage() {
   `;
 
   return renderDocument({
-    title: 'Master AI Security Syllabus & PDF Downloads (AISEC-101 to 400)',
-    description: 'Download official syllabus PDFs for all 11 TechClick AI Security Academy courses covering OWASP LLM/Agentic 2026, RAG, MCP, AI Red Teaming, AI SOC, GRC, and Cloud AI Security.',
+    title: 'Master Syllabus & PDF Downloads (All 16 AISEC & AIWORK Courses)',
+    description: 'Download official syllabus PDFs for all 16 TechClick AI Security Academy courses covering AI Security (AISEC-101–400) and Applied AI for Infra, NetSec Ops, Excel, Business Migration & Automation (AIWORK-101–105).',
     canonicalPath: '/syllabus/',
     currentPath: '/syllabus/',
     bodyHtml,

@@ -402,6 +402,11 @@ export function renderEnquiryForm({ id = 'training-enquiry-form', defaultCourse 
         <option value="AISEC-201 to 204 (Prompt, RAG, Agentic/MCP, Supply Chain)"${/^AISEC-2/.test(defaultCourse) ? ' selected' : ''}>AISEC-201 to 204 (Prompt, RAG, Agentic/MCP, Supply Chain)</option>
         <option value="AISEC-301 to 304 (Red Team, AI SOC, GRC, Cloud Controls)"${/^AISEC-3/.test(defaultCourse) ? ' selected' : ''}>AISEC-301 to 304 (Red Team, AI SOC, GRC, Cloud Controls)</option>
         <option value="AISEC-400 Capstone & Certification Prep"${defaultCourse === 'AISEC-400' ? ' selected' : ''}>AISEC-400 Capstone &amp; Certification Prep</option>
+        <option value="AIWORK-101: Practical AI for IT & Infra Ops"${defaultCourse === 'AIWORK-101' ? ' selected' : ''}>AIWORK-101: Practical AI for IT &amp; Infra Ops</option>
+        <option value="AIWORK-102: AI for Network & Cybersecurity Ops"${defaultCourse === 'AIWORK-102' ? ' selected' : ''}>AIWORK-102: AI for Network &amp; Cybersecurity Ops</option>
+        <option value="AIWORK-103: AI for Excel & Office Productivity"${defaultCourse === 'AIWORK-103' ? ' selected' : ''}>AIWORK-103: AI for Excel &amp; Office Productivity</option>
+        <option value="AIWORK-104: Business AI Migration Blueprint"${defaultCourse === 'AIWORK-104' ? ' selected' : ''}>AIWORK-104: Business AI Migration Blueprint</option>
+        <option value="AIWORK-105: Work Smart with No-Code AI Automation"${defaultCourse === 'AIWORK-105' ? ' selected' : ''}>AIWORK-105: Work Smart with No-Code AI Automation</option>
         <option value="Corporate / AI SOC B2B Enquiry">Corporate / AI SOC B2B Enquiry</option>
       </select>
     </div>
@@ -485,7 +490,7 @@ export function renderDocument({
   ${renderFloatingWhatsApp()}
   <script defer src="/assets/app.js"></script>
   <script defer src="/assets/ai-bg.js?v=20261215b"></script>
-  <script defer src="/assets/ai-chat.js?v=20261215b"></script>
+  <script defer src="/assets/ai-chat.js?v=20261215c"></script>
   ${extraScripts.map((src) => `<script defer src="${src}"></script>`).join('\n  ')}
 </body>
 </html>`;

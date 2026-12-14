@@ -83,7 +83,7 @@ export function buildRoadmapsPage() {
       <span class="eyebrow">Step-by-Step 3 / 6 / 12-Month Tracks</span>
       <h1>AI Security <span class="text-gradient">Career Roadmaps</span></h1>
       <p class="lead">
-        Choose the transition track that matches your current background. Every roadmap maps directly to our 11 AISEC courses, 8 browser simulators, 25 NovaFin Bank labs, and global certifications.
+        Choose the transition track that matches your current background. Every roadmap maps directly to our 16 AISEC &amp; AIWORK courses, 8 browser simulators, 25 NovaFin Bank labs, and global certifications.
       </p>
       <div class="tag-list" style="margin-top:18px;">
         ${ROADMAPS.map((r) => `<a class="badge" href="#${r.id}">${esc(r.title.split('→')[0].trim())} →</a>`).join('')}

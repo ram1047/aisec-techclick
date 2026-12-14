@@ -11,7 +11,7 @@ import {
 } from '../components/layout.mjs';
 
 const BOOM_STATS = [
-  { value: '11 Courses', label: 'AISEC-101 to AISEC-400 Curriculum', note: 'From LLM fundamentals and OWASP/ATLAS to Red Teaming, AI SOC & GRC' },
+  { value: '16 Courses', label: 'AI Security + Practical AI for Work & Business', note: '11 AISEC security courses + 5 AIWORK courses for Infra, NetSec, Excel & Business' },
   { value: '8 Live Sims', label: 'Browser-Based AI Attack & Defense Lab', note: 'Prompt injection, RAG poisoning, MCP tool abuse, guardrails & Red vs Blue' },
   { value: '25 Labs', label: 'NovaFin Bank Enterprise Cyber Range', note: 'Story-driven hands-on labs from asset discovery to CISO capstone report' },
   { value: '2026 Ready', label: 'OWASP LLM, Agentic ASI & SecAI+ Aligned', note: 'Mapped to OWASP LLM/ASI 2026, MITRE ATLAS, NIST AI RMF & ISO 42001' },
@@ -59,7 +59,7 @@ export function buildHomePage() {
         <span class="eyebrow">TechClick AI Security Academy · Lucknow, India</span>
         <h1>Secure the AI Era — <span class="text-gradient">Learn to Attack, Defend &amp; Govern AI Systems</span></h1>
         <p class="lead">
-          Master LLM, RAG, Agentic AI, MCP, AI SOC, and AI Governance through 11 structured courses, 8 safe browser-based AI Attack Simulators, and 25 guided hands-on labs built on the fictional <strong>NovaFin Bank</strong> enterprise.
+          Master LLM, RAG, Agentic AI, MCP, AI SOC, AI Governance, and practical AI automation for IT Infra, NetSec Ops, Excel, and Business Migration through <strong>16 structured courses</strong>, 8 safe browser-based AI Attack Simulators, and 25 guided hands-on labs.
         </p>
         <div class="btn-row" style="margin-top:24px;">
           <a class="btn btn-primary" href="/courses/">Explore Courses</a>
@@ -126,18 +126,31 @@ export function buildHomePage() {
     <div class="container">
       <div class="section-head">
         <div>
-          <span class="eyebrow">11 Structured Courses</span>
-          <h2>From LLM Fundamentals to End-to-End AI Red Teaming &amp; Governance</h2>
-          <p>Available in self-paced, live instructor-led, and corporate formats. Every course includes downloadable syllabus PDFs, mapped NovaFin labs, and interview Q&amp;A. <strong>${esc(SITE.feesLabel)}.</strong></p>
+          <span class="eyebrow">16 Structured Courses · Two Tracks</span>
+          <h2>AI Security Mastery + Practical AI for Infra, Excel &amp; Business</h2>
+          <p>Available in self-paced, live instructor-led, and corporate formats. Every course includes downloadable syllabus PDFs, hands-on workflows, and interview Q&amp;A. <strong>${esc(SITE.feesLabel)}.</strong></p>
         </div>
-        <a class="btn btn-secondary" href="/courses/">View All 11 Courses →</a>
+        <a class="btn btn-secondary" href="/courses/">View All 16 Courses →</a>
       </div>
       <div class="grid grid-3">
         ${COURSES.slice(0, 6).map((c) => renderCourseCard(c)).join('')}
       </div>
-      <div style="text-align:center;margin-top:26px;">
-        <a class="btn btn-primary" href="/courses/">Explore All 11 Courses (AISEC-101 to AISEC-400)</a>
-        <a class="btn btn-secondary" href="/syllabus/" style="margin-left:10px;">Download All Syllabus PDFs</a>
+
+      <div class="section-head" style="margin-top:52px;">
+        <div>
+          <span class="eyebrow">New · 5 Applied AI &amp; Business Migration Courses</span>
+          <h2>Use AI on Your Infra, Security Ops, Excel &amp; Business — Do More with Less</h2>
+          <p>Built for everyday IT/infra admins, network &amp; cybersecurity operations engineers, Excel/MIS professionals, and business owners migrating their work to AI with lean resources.</p>
+        </div>
+        <a class="btn btn-secondary" href="/courses/">Browse All 16 Courses →</a>
+      </div>
+      <div class="grid grid-3">
+        ${COURSES.filter((c) => c.code.startsWith('AIWORK-')).map((c) => renderCourseCard(c)).join('')}
+      </div>
+
+      <div style="text-align:center;margin-top:30px;">
+        <a class="btn btn-primary" href="/courses/">Explore All 16 Courses (AISEC-101–400 &amp; AIWORK-101–105)</a>
+        <a class="btn btn-secondary" href="/syllabus/" style="margin-left:10px;">Download All 16 Syllabus PDFs</a>
       </div>
     </div>
   </section>
@@ -352,7 +365,7 @@ export function buildHomePage() {
 
   return renderDocument({
     title: 'TechClick AI Security Academy | Secure the AI Era — Courses, Simulators & 25 Labs',
-    description: 'Master AI & LLM cybersecurity with TechClick AI Security Academy (aisec.techclick.in). 11 courses (AISEC-101 to 400), 8 browser-based AI Attack Simulators, 25 NovaFin Bank labs, and CompTIA SecAI+, AAISM, AIGP & CAISP prep.',
+    description: 'Master AI & LLM cybersecurity plus practical AI for IT Infra, NetSec Ops, Excel, and Business Migration at TechClick AI Security Academy (aisec.techclick.in). 16 courses, 8 AI Attack Simulators, 25 NovaFin Bank labs, and CompTIA SecAI+, AAISM, AIGP & CAISP prep.',
     canonicalPath: '/',
     currentPath: '/',
     bodyHtml,
