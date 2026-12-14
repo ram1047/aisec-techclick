@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3219 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | AI SECURITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (RAG Architecture Explained) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. Ingest & Chunk Internal Docs \(PDFs, SOPs, Wikis\)) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. Convert Chunks to Embeddings in Vector Database) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. Enforce Pre-Retrieval User ACLs on Top-K Search) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. Send Grounded Context + Citations to LLM) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (RAG keeps answers fresh and private - enforce ACLs before retrieval) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Retrieval-Augmented Generation \(RAG\) is the most practical way for Indian SMBs and) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (enterprises to connect an AI assistant to their own SOPs, product catalogs, HR policies,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (or runbooks without expensive model retraining. When documents are uploaded, they are) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (split into clean chunks, converted into numerical vectors \(embeddings\), and indexed) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (inside a vector database. When a user asks a question, the system searches the vector) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (store for the top matching chunks and hands only those relevant excerpts to the LLM so) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (it can draft a grounded answer with citations. Two security details make or break) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (enterprise RAG: first, scrub sensitive secrets or unapproved files during ingestion;) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (second, enforce document-level Access Control Lists \(RBAC/ABAC\) inside the vector query) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (BEFORE chunks ever reach the LLM prompt so an intern can never retrieve confidential) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (finance or HR files.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 427 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 413 Td (Interactive Simulator: https://aisec.techclick.in/simulators/prompt-injection-playground/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 399 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/ai-agent-design-checklist/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003613 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3759
+%%EOF

@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3245 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | EXCEL & DATA) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (Excel + AI: Formulas and Prompts Cheatsheet) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (This TechClick Excel + AI cheatsheet gives MIS executives, accountants, and analysts) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (exact prompt patterns and formulas for XLOOKUP, SUMIFS, GST calculations, messy data) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (cleaning, Power Query M code, and VBA macros - plus a 4-point audit checklist to verify) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td (every number.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 698 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 678.5 Td (High-Value Excel Formulas to Request With AI) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (- Modern lookup: =XLOOKUP\(A2, PriceList!$A$2:$A$500, PriceList!$C$2:$C$500, "Missing"\)) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (- Multi-condition sum: =SUMIFS\(D2:D500, B2:B500, "North", C2:C500, ">20000"\)) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (- Clean messy text: =PROPER\(TRIM\(SUBSTITUTE\(A2, CHAR\(160\), " "\)\)\)) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (- Indian 18% GST rounded: =ROUND\(D2*1.18, 2\)) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (- Readable complex formula with LET: =LET\(net, D2-E2, gst, net*0.18, ROUND\(net+gst,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td (2\)\)) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 581.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 562 Td (Copy-Ready Excel AI Prompt Templates) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 546 Td (- Formula prompt: "In Excel 365, Column A has SKU, B has Region, C has Invoice Date) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 532.5 Td (\(DD-MM-YYYY\), D has Amount. Write a formula to sum Amount for West region in Q4.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 519 Td (- Power Query prompt: "Write a Power Query M step to trim spaces, convert DD-MM-YYYY) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 505.5 Td (text to Date, and remove duplicate Invoice_No keeping the latest row.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 492 Td (- VBA macro prompt: "Write a commented Excel VBA macro that exports each unique branch) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 478.5 Td (in Column B to its own PDF in C:\\Reports\\ without modifying the master sheet.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 465 Td (- Audit rule: Always test AI formulas on 5 known rows and compare SUM control totals) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 451.5 Td (before sharing.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 438 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 424.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-excel-and-data/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 410.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/excel-ai-formula-lab/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003639 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3785
+%%EOF

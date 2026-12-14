@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5724 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AIW-02: AI for Excel & Data Professionals) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Beginner-Intermediate  |  Duration: 4 Weeks \(20 Hours\)  |  Modes: Live Instructor-Led, Recorded Self-Paced, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Turn 4-hour manual Excel reconciliations and monthly MIS reports into repeatable) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (15-minute AI-assisted workflows - using Copilot, ChatGPT, Claude, Power Query, VBA,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (and Google Sheets.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: Working comfort with Microsoft Excel or Google Sheets \(basic formulas,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td (sorting, filtering\). No programming required.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 580 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 574 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 558 Td (Module 1: Copilot in Excel, ChatGPT & Claude for Formulas \(XLOOKUP, IFS, LET, LAMBDA\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- Prompting AI with exact column headers and sample rows for 100% working formulas) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Replacing fragile VLOOKUPs with XLOOKUP, dynamic arrays, LET, and reusable LAMBDA) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 519 Td (- Explaining and fixing complex inherited formulas written by someone else) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 506 Td (Module 2: Cleaning Messy Data with AI \(Dedupe, Split, Standardise\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Fixing mixed Indian date formats \(DD-MM-YYYY vs MM/DD/YY\), currency symbols, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (extra spaces) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 467 Td (- Splitting combined address, SKU, and GST invoice strings reliably) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Handling missing values and duplicate customer/vendor records safely) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 441 Td (Module 3: Pivot Tables, Dashboards & Charts with AI Help) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- Designing KPI layouts for sales, collections, inventory, and branch performance) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 415 Td (- Using AI to recommend the clearest chart types and write executive variance) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (commentary) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Conditional formatting rules and dynamic slicers generated via AI) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 376 Td (Module 4: Power Query + AI for Monthly Report Automation) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 363 Td (- Merging 12 monthly CSV/Excel files automatically with Power Query) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 350 Td (- Using ChatGPT/Claude to write custom Power Query M transformations) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 337 Td (- One-click Refresh workflows that eliminate copy-paste errors) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 324 Td (Module 5: Writing VBA, Office Scripts & Python in Excel with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 311 Td (- Generating clean, commented VBA macros for formatting, PDF export, and sheet) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 298 Td (splitting) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 285 Td (- Office Scripts for Excel on the web and Python-in-Excel for quick statistical checks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 272 Td (- Running macros safely on test copies before touching master workbooks) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 259 Td (Module 6: AI for MIS Reports, Sales Analysis & Forecasting Basics) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 246 Td (- Automated month-on-month, region-wise, and product-margin variance tables) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 233 Td (- Simple trend and seasonality forecasting with clear assumption notes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 220 Td (- Turning raw numbers into a 5-bullet summary for leadership) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 207 Td (Module 7: Google Sheets + Apps Script + AI Automation) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 194 Td (- Building live Google Sheets trackers with AI-generated Apps Script triggers) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 181 Td (- Auto-sending weekly summary emails or Slack/WhatsApp alerts when KPIs cross) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 168 Td (thresholds) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 155 Td (- Connecting Google Forms to auto-cleaned reporting sheets) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 142 Td (Module 8: Checking AI's Numbers - Validation & Audit Trail) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 129 Td (- Why you never blindly trust AI math: control totals, checksums, and spot audits) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 116 Td (- Masking salaries, PAN/Aadhaar, and client names before pasting sample rows into AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 103 Td (- Documenting formulas and scripts so auditors and teammates can verify every step) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2308 >>
+stream
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 756 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 750 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 734 Td (* Generate and debug advanced formulas \(XLOOKUP, IFS, SUMIFS, LET, LAMBDA\) from) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 721 Td (plain-English descriptions.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 708 Td (* Clean messy multi-column exports - deduplication, date/phone/GSTIN standardisation,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 695 Td (and text splitting - in minutes.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 682 Td (* Build interactive Pivot Tables, executive dashboards, and clear commentary charts) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 669 Td (using AI assistance.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 656 Td (* Combine Power Query with AI-generated M code to refresh monthly MIS reports with one) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 643 Td (click.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 630 Td (* Write and test safe Excel VBA macros, Office Scripts, Python-in-Excel snippets, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 617 Td (Google Apps Scripts.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 604 Td (* Validate every AI-generated number with cross-check formulas and a clean audit trail) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 591 Td (before management review.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 578 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 572 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 556 Td (Microsoft Excel, Copilot in Excel, Power Query, VBA / Office Scripts, Python in Excel,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 543 Td (Google Sheets, Apps Script, ChatGPT / Claude) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 530 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 524 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 508 Td (- Lab 06: Sensitive Data & PII Leakage Audit) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 495 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 489 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 473 Td (TechClick AI for Excel & Data Certificate) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 2/2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000006042 00000 n 
+0000006178 00000 n 
+0000008538 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8674
+%%EOF

@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3189 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | AI SAFETY) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (Safe AI Use at Work: Do's and Don'ts) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  DO: Anonymise Client Names, IPs & Salary Numbers First) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  DO: Verify Every Formula, Legal Clause & Number Before Sending) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  DON'T: Paste Passwords, API Keys, PAN/Aadhaar or Source Code) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  DON'T: Upload Confidential Ledgers to Unapproved Public AI) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (Print and share this 1-page rule with every department on day one) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Shadow AI - employees pasting confidential company data into personal free AI accounts -) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (is now one of the fastest-growing workplace data-leakage risks. Yet banning AI) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (completely only pushes staff to use it secretly on personal phones. The smart approach) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (is clear, practical Do's and Don'ts that every employee can follow in seconds. DO use) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (company-approved AI tools with training history turned off, replace real customer names,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (phone numbers, PAN/Aadhaar details, and server IPs with dummy placeholders, and treat) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (every AI draft as work from a fast junior intern that must be verified before sending.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (DON'T ever paste passwords, API keys, private contracts, payroll sheets, or proprietary) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (source code into public free chats. Combining this simple habit with basic DLP and India) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (DPDP Act awareness lets your team enjoy full AI speed without risking a data breach.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 440.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-everyone-at-work/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 426.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/prompt-builder-scorer/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 412.5 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/ai-data-privacy-dos-donts-staff/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003583 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3729
+%%EOF

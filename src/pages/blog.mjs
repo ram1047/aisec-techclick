@@ -42,10 +42,10 @@ export function buildBlogIndexPage(allPosts) {
   <section class="section">
     <div class="container">
       ${renderBreadcrumbs(crumbs)}
-      <span class="eyebrow">30 Original Technical Guides · 1,200–1,800 Words Each</span>
-      <h1>TechClick <span class="text-gradient">AI Security Blog</span></h1>
+      <span class="eyebrow">${allPosts.length} Practical Guides · AI for Work &amp; AI Security</span>
+      <h1>TechClick <span class="text-gradient">AI &amp; Security Blog</span></h1>
       <p class="lead">
-        Practical, engineer-written deep dives on OWASP LLM &amp; Agentic 2026, Prompt Injection, MCP security, RAG poisoning, Red Teaming, AI SOC, Shadow AI, NIST AI RMF, ISO 42001, EU AI Act, and India’s DPDP Act.
+        Plain-English guides for working professionals, Excel/MIS teams, network &amp; SOC engineers, infra/cloud teams, and business owners — each linked directly to its course, browser simulator, and A4 PDF cheatsheet.
       </p>
 
       <div class="filter-bar" style="margin-top:22px;">
@@ -87,8 +87,8 @@ export function buildBlogIndexPage(allPosts) {
   `;
 
   return renderDocument({
-    title: 'AI Security Blog — 30 Deep-Dive Guides (2026)',
-    description: '30 original AI security technical guides covering OWASP LLM/Agentic 2026, MCP security, RAG poisoning, garak/PyRIT/promptfoo, AI SOC, Shadow AI, NIST AI RMF, ISO 42001 & India DPDP Act.',
+    title: 'AI & Security Blog — Practical Guides | TechClick',
+    description: '42 practical guides by TechClick on AI at work, Excel AI, NOC/SOC troubleshooting, prompt injection, OWASP LLM, AI agents, AIOps & small business AI ROI.',
     canonicalPath: '/blog/',
     currentPath: '/blog/',
     bodyHtml,
@@ -173,9 +173,11 @@ export function buildBlogPostPage(post, allPosts) {
           </p>
         </div>
         <div class="btn-row">
-          ${relatedCourses.map((c) => `<a class="btn btn-primary btn-sm" href="/courses/${c.slug}/">Explore ${esc(c.code)}</a>`).join('')}
-          ${post.relatedLab ? `<a class="btn btn-secondary btn-sm" href="${post.relatedLab}">Open Companion Lab</a>` : ''}
-          <a class="btn btn-secondary btn-sm" href="/simulator/">Try Simulator</a>
+          ${relatedCourses.map((c) => `<a class="btn btn-primary btn-sm" href="/courses/${c.slug}/">Course: ${esc(c.code)} →</a>`).join('')}
+          ${post.relatedSimulator ? `<a class="btn btn-secondary btn-sm" href="${post.relatedSimulator}">Simulator: ${esc(post.relatedSimulatorLabel || 'Try Now')} →</a>` : `<a class="btn btn-secondary btn-sm" href="/simulators/">Try Simulators →</a>`}
+          ${post.relatedCheatsheet ? `<a class="btn btn-secondary btn-sm" href="${post.relatedCheatsheet}">Cheatsheet: ${esc(post.relatedCheatsheetLabel || 'Download PDF')}</a>` : ''}
+          ${post.relatedInfographic ? `<a class="btn btn-secondary btn-sm" href="${post.relatedInfographic}">Infographic →</a>` : ''}
+          ${post.relatedLab ? `<a class="btn btn-secondary btn-sm" href="${post.relatedLab}">Open Lab</a>` : ''}
         </div>
       </div>
 
@@ -207,8 +209,8 @@ export function buildBlogPostPage(post, allPosts) {
   `;
 
   return renderDocument({
-    title: post.title,
-    description: post.summary,
+    title: (post.seoTitle || post.title).slice(0, 60),
+    description: (post.seoDescription || post.summary).slice(0, 155),
     canonicalPath: `/blog/${post.slug}/`,
     currentPath: '/blog/',
     bodyHtml,

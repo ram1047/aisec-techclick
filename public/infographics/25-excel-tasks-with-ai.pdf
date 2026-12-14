@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3416 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | EXCEL & DATA) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (25 Excel Tasks You Can Do With AI) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. Formulas: XLOOKUP, SUMIFS, IFS, LET, LAMBDA & Fixes) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. Cleaning: Dedupe, Split Names/GSTIN, Fix Dates & Spaces) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. Reporting: Pivots, Variance Commentary & KPI Dashboards) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. Automation: Power Query M, VBA Macros & Apps Script) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (Always cross-check totals & anonymise sensitive payroll/PAN rows) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Excel users, MIS executives, and accountants spend thousands of hours each year fighting) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (nested formulas, broken CSV exports, and repetitive monthly packs. This infographic) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (groups 25 high-impact Excel tasks into four practical pillars you can accelerate) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (immediately with Copilot, ChatGPT, or Claude. Under Formulas, AI writes XLOOKUP, SUMIFS,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (dynamic arrays, LET, and LAMBDA expressions from plain English and explains inherited) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (spreadsheets. Under Data Cleaning, AI generates exact formulas or Power Query M steps to) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (standardise Indian DD-MM-YYYY dates, split addresses, and remove duplicates. Under) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (Reporting, AI helps structure Pivot layouts, conditional formatting, and sharp) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (management commentary. Under Automation, AI drafts commented VBA macros, Office Scripts,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (and Google Apps Scripts to split branch reports into PDFs automatically. Remember two) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (non-negotiable habits: never paste confidential payroll or PAN data into public AI, and) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td (always verify control totals before sending numbers to leadership.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 427 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 413.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-excel-and-data/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 399.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/excel-ai-formula-lab/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 385.5 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/excel-ai-formulas-prompts/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003810 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3956
+%%EOF

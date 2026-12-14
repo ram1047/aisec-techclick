@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 2607 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | NON-TECHNICAL) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (AI Data Privacy Do's and Don'ts for Staff) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (Share this 1-page TechClick AI Data Privacy cheatsheet with every employee on day one.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (It sets crystal-clear Do's and Don'ts aligned with India's DPDP Act and enterprise) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (security hygiene so teams can use AI confidently without leaking customer or company) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td (secrets.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 698 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 678.5 Td (NEVER Paste Into Public AI Tools) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (- Passwords, API keys, OTPs, SSL private keys, or VPN/firewall configs.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (- Customer or employee PII: Aadhaar, PAN, bank accounts, personal phone lists, payroll) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (sheets.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (- Unpublished financials, M&A agreements, proprietary source code, or confidential) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (client contracts.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 575.5 Td (ALWAYS Do Before Using AI at Work) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 559.5 Td (- Use company-approved AI accounts with model-training / chat-history opt-out enabled.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 546 Td (- Anonymise data first: replace real names with [Client A] and real figures with) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 532.5 Td (scaled sample numbers.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 519 Td (- Fact-check every calculation, legal reference, and technical command before sending) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 505.5 Td (or executing.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 492 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 478.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-everyone-at-work/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 464.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/prompt-builder-scorer/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003001 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3147
+%%EOF

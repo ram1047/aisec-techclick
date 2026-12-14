@@ -1,0 +1,131 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5820 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AIW-03: AI for Network & Security Operations Engineers \(AI-Powered NOC/SOC\)) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Intermediate  |  Duration: 6 Weeks \(32 Hours\)  |  Modes: Live Instructor-Led, Recorded Self-Paced, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Upgrade your NOC and SOC workflow with AI - troubleshoot routing and PCAPs faster,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (audit multi-vendor firewall rules, triage SIEM alerts accurately, automate configs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (with Python/Ansible, and secure enterprise LLM apps.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: Hands-on experience in networking \(TCP/IP, routing/switching,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td (firewalls\) or SOC L1/L2 operations.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 580 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 574 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 558 Td (Module 1: AI in NOC/SOC - Where It Helps and Where It Fails) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- High-leverage NOC/SOC tasks vs. high-risk areas where AI hallucinates) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Sanitising IPs, internal hostnames, ASN details, and customer PII before prompting) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 519 Td (- Human-in-the-loop verification standards for production security ops) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 506 Td (Module 2: AI-Assisted Troubleshooting - Logs, PCAPs & Routing \(BGP/OSPF\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Feeding structured syslog, show-command outputs, and tshark summaries to AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (- Diagnosing BGP neighbor flaps, OSPF adjacency drops, IPSec Phase 1/2 failures, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 467 Td (asymmetric routing) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (- Turning raw CLI captures into step-by-step isolation plans) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 441 Td (Module 3: Generating & Reviewing Firewall Policies \(Palo Alto, FortiGate, Check Point,) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 428 Td (Zscaler\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 415 Td (- Auditing rulebases for any-any rules, overly broad ports, shadowed rules, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (missing logging) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Drafting least-privilege PAN-OS, FortiOS, Check Point, and ZIA/ZPA policy changes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 376 Td (- Peer-reviewing AI-generated CLI snippets before pushing to change windows) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 363 Td (Module 4: Alert Triage & Incident Summaries with AI \(Sentinel, Splunk, Wazuh\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 350 Td (- Writing and tuning KQL \(Sentinel\), SPL \(Splunk\), and Wazuh rules with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 337 Td (- Structured alert triage: separating True Positives from False Positives) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 324 Td (- Catching AI triage mistakes \(benign admin scripts, proxy IPs, missed lateral) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 311 Td (movement\)) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 298 Td (Module 5: Threat Intel Enrichment - IOC Lookup, CVE Summaries & MITRE ATT&CK) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 285 Td (- Turning verbose vendor CVE advisories into 5-line impact & patching briefs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 272 Td (- Mapping observed attacker commands and logs to MITRE ATT&CK techniques) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 259 Td (- Drafting Sigma and YARA detection starters for threat hunting) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 246 Td (Module 6: Python + Ansible + AI for Network Automation) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 233 Td (- Generating Netmiko/NAPALM Python scripts for automated multi-vendor config backups) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 220 Td (- Building Ansible playbooks for NTP, SNMP, and banner compliance checks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 207 Td (- Safe dry-run \(`--check`\) testing in lab topologies before production) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 194 Td (Module 7: Building a SOC/NOC AI Assistant \(RAG over Runbooks & SOPs\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 181 Td (- Indexing internal troubleshooting SOPs, escalations, and vendor KBs into a private) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 168 Td (RAG bot) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 155 Td (- Enforcing document-level access control so sensitive credentials stay excluded) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 142 Td (- Citation-grounded answers so engineers see the exact SOP section) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 129 Td (Module 8: AI Security - Prompt Injection, Data Leakage, OWASP LLM Top 10 & Guardrails) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 116 Td (- Direct and indirect prompt injection inside logs, emails, and ticket descriptions) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 103 Td (- OWASP Top 10 for LLM Applications and Shadow AI governance via SASE/DLP) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3276 >>
+stream
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 756 Td (- Deploying input/output guardrails and audit telemetry) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 743 Td (Module 9: Change Management & PIR/RCA Writing with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 730 Td (- Drafting CAB-ready change requests with pre-checks, execution steps, and rollback) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 717 Td (plans) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 704 Td (- Converting war-room timelines into clean executive Post-Incident Reviews \(PIR\) and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 691 Td (RCAs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 678 Td (- Standardising shift-handover briefs across 24x7 NOC/SOC teams) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 665 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 659 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 643 Td (* Troubleshoot syslog bursts, packet capture summaries, and BGP/OSPF/VPN faults faster) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 630 Td (using structured AI workflows.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 617 Td (* Review and harden Palo Alto, FortiGate, Check Point, and Zscaler policies with AI to) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 604 Td (catch any-any and shadowed rules.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 591 Td (* Triage Microsoft Sentinel, Splunk, and Wazuh alerts while spotting where AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 578 Td (suggestions hallucinate or miss context.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 565 Td (* Enrich IOCs, summarise CVEs, and map incidents to MITRE ATT&CK and MITRE ATLAS in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 552 Td (minutes.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 539 Td (* Generate and review Python + Ansible scripts for automated config backups and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 526 Td (compliance checks.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 513 Td (* Build a private RAG assistant over internal runbooks/SOPs and apply OWASP LLM Top 10) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 500 Td (guardrails.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 487 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 481 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 465 Td (Palo Alto / FortiGate / Zscaler, Microsoft Sentinel \(KQL\), Splunk \(SPL\), Wazuh,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 452 Td (Wireshark / tshark, Python \(Netmiko\), Ansible, MITRE ATT&CK / OWASP LLM) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 439 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 433 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 417 Td (- Lab 18: SIEM Detection Rules for Prompt Injection & Tool Abuse) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 404 Td (- Lab 19: AI Incident Response Playbook Execution) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 391 Td (- Lab 21: SASE & Shadow AI Governance Controls) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 378 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 372 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 356 Td (CompTIA SecAI+ \(CY0-001\), TechClick AI-Powered NOC/SOC Certificate) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 2/2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000006138 00000 n 
+0000006274 00000 n 
+0000009602 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9738
+%%EOF

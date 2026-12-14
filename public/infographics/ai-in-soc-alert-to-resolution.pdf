@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3303 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | SOC & SECURITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (AI in SOC: Alert-to-Resolution Flow) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. SIEM Ingests Alert \(Sentinel / Splunk / Wazuh\)) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. AI Summarises Logs, Enriches IOCs & Maps ATT&CK) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. Analyst Verifies Context \(Catches AI Blind Spots\)) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. Approved Containment + Automated Ticket & RCA Draft) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (AI accelerates triage; human analysts own the containment decision) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Modern Security Operations Centers drown in alert noise, yet blindly letting AI) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (auto-close alerts is dangerous. This visual maps the proven four-stage AI-powered SOC) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (workflow used by high-performing L1-L3 teams. Stage 1 captures structured telemetry from) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (Microsoft Sentinel, Splunk, or Wazuh with sensitive secrets masked. Stage 2 uses an AI) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (assistant to correlate related events, summarise obfuscated PowerShell or HTTP logs in) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (plain English, enrich IOCs, and map observed behaviour to MITRE ATT&CK techniques. Stage) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (3 is the critical human checkpoint: the analyst validates whether the activity is an) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (approved backup cron, a corporate Zscaler egress IP, or a hidden prompt injection inside) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (log headers. Stage 4 executes approved containment playbooks and lets AI draft the) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (ServiceNow ticket update and Post-Incident Review \(PIR\). Done right, AI cuts L1 triage) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (fatigue dramatically while keeping human judgment firmly in charge of security outcomes.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 427 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 413 Td (Interactive Simulator: https://aisec.techclick.in/simulators/ai-soc-alert-triage/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 399 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/soc-analyst-ai-prompts/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003697 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3843
+%%EOF

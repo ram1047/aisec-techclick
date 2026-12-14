@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 2763 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | NETWORK & SECURITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (Firewall Policy Review With AI: Checklist) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (Use this TechClick Firewall Policy Review checklist before quarterly audits or CAB) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (reviews. It covers sanitising Palo Alto, FortiGate, Check Point, and Zscaler exports,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (flagging any-any and shadowed rules, locking down SSH/RDP/SMB, enforcing logging, and) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td (validating least-privilege changes.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 698 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 678.5 Td (8-Point Automated & AI-Assisted Rule Audit) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (- 1. Zero `any -> any` allow rules - replace with explicit zones, subnets, and) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (App-IDs.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (- 2. Zero management ports \(22/SSH, 3389/RDP, 445/SMB, 23/Telnet\) exposed from) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (Untrust/Any.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (- 3. Detect shadowed rules sitting below broader ALLOW/DENY rules.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td (- 4. Remove unused / zero-hit rules older than 90 days after owner sign-off.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 581.5 Td (- 5. Confirm logging at session end + SIEM forwarding on every ALLOW and DENY rule.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 568 Td (- 6. Verify security profiles \(AV, IPS, URL Filtering, SSL Inspection / DLP\) attached) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 554.5 Td (to outbound internet rules.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 541 Td (- 7. Enforce change ticket ID and expiry date on every temporary exception rule.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 527.5 Td (- 8. Always run vendor commit-validate / dry-run before pushing production policy) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 514 Td (changes.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 500.5 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 487 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 473 Td (Interactive Simulator: https://aisec.techclick.in/simulators/firewall-rule-risk-checker/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003157 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3303
+%%EOF

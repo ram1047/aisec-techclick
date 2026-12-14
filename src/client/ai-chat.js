@@ -118,12 +118,12 @@
       };
     }
 
-    // 6a. Applied AI for Infra, NetSec Ops, Excel, Business Migration & Automation (AIWORK-101 to 105)
-    if (/\b(excel|sheet|spreadsheet|vba|mis|office|business|migrate|migration|sme|owner|founder|less resource|automate|automation|no-code|nocode|n8n|zapier|infra|infrastructure|sysadmin|operation|operations|aiwork)\b/i.test(q)) {
+    // 6a. Applied AI for Work Courses (AIW-01 to AIW-05)
+    if (/\b(excel|sheet|spreadsheet|vba|mis|office|business|migrate|migration|sme|owner|founder|less resource|automate|automation|no-code|nocode|n8n|zapier|infra|infrastructure|sysadmin|operation|operations|cheatsheet|pdf|roi|readiness)\b/i.test(q)) {
       return {
         html:
-          '<strong>5 Practical Applied AI &amp; Business Courses (AIWORK-101 to 105)</strong><br/>• <strong>AIWORK-101:</strong> Practical AI for Everyday IT &amp; Infrastructure Ops<br/>• <strong>AIWORK-102:</strong> AI for Network Security &amp; Cybersecurity Ops Engineers<br/>• <strong>AIWORK-103:</strong> AI for Excel, Reporting &amp; Office Productivity<br/>• <strong>AIWORK-104:</strong> Business AI Migration (30/60/90-Day Blueprint)<br/>• <strong>AIWORK-105:</strong> Work Smart with Less Resources (No-Code AI Automation)<br/><a href="/courses/">Explore All 16 Courses →</a> · <a href="/syllabus/">Download PDFs →</a>',
-        wa: { label: 'Ask Advisor About Business / Work AI Courses', summary: rawText },
+          '<strong>5 Practical "AI for Work" Courses (Live + Recorded)</strong><br/>• <a href="/courses/ai-for-everyone-at-work/">AI for Everyone at Work</a> (Non-Technical, 3w)<br/>• <a href="/courses/ai-for-excel-and-data/">AI for Excel &amp; Data</a> (4w)<br/>• <a href="/courses/ai-for-network-security-operations/">AI for Network &amp; Security Ops (NOC/SOC)</a> (6w)<br/>• <a href="/courses/ai-for-infrastructure-automation/">AI for Infrastructure &amp; Cloud</a> (6w)<br/>• <a href="/courses/ai-business-transformation/">AI Business Transformation</a> (4w)<br/>Also try our <a href="/simulators/">9 Free Simulators</a> &amp; <a href="/cheatsheets/">10 A4 Cheatsheets</a>!',
+        wa: { label: 'Ask Live Agent About Courses & Fees', summary: rawText },
       };
     }
 

@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3359 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | AI BASICS) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (AI vs Automation vs AI Agents: Differences) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. Classic Automation: Fixed If-This-Then-That Rules) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. GenAI Assistant: Human Prompts -> AI Drafts Reply) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. AI Workflow: Trigger -> AI Step -> Fixed Next Action) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. AI Agent: Goal -> Plans, Calls Tools & Requests Approval) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (Use simple automation first; add AI agents only where judgment is needed) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Teams often waste budget buying "AI agents" when a simple automation rule would be) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (faster, cheaper, and more reliable. Classic automation follows deterministic) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (if-this-then-that logic: every time a Google Form is submitted, copy the row into a) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (spreadsheet. Generative AI assistants add language and reasoning, but wait for a human) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (to type a prompt and review the output. AI workflows combine both worlds - a trigger) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (wakes up an LLM to classify or summarise data, then passes the result to a fixed) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (downstream step. Full AI agents go one step further: given a goal and a set of tools) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (\(email, ticketing, cloud APIs, MCP servers\), the agent decides which steps to take) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (dynamically. For Indian SMBs and enterprise IT teams alike, the golden rule is) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (practical: use classic automation for predictable tasks, AI workflows for messy) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (text/logs, and AI agents with strict human-in-the-loop approvals for multi-step) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td (operational decisions.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 427 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 413.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-infrastructure-automation/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 399.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/ai-agent-workflow-builder/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 385.5 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/ai-agent-design-checklist/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003753 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3899
+%%EOF

@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 2468 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | INFRA & CLOUD) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (Terraform / Ansible / Bash Prompts for Infra Engineers) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (This TechClick cheatsheet gives system admins, cloud, and DevOps engineers copy-ready) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (prompt patterns for generating and auditing Terraform modules, idempotent Ansible) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (playbooks, safe Bash/PowerShell scripts with dry-run flags, and rapid Kubernetes) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td (troubleshooting.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 698 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 678.5 Td (IaC & Automation Prompt Templates) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (- Terraform module: "Write a Terraform AWS S3 module with encryption, versioning,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (block-public-access, and lifecycle rules. Flag any Checkov/CIS gaps.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (- Ansible playbook: "Generate an idempotent Ansible playbook for Ubuntu 24.04 to) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (configure chrony NTP, disable root SSH login, and support `--check` mode.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (- Safe Bash script: "Write a Bash script with `set -euo pipefail` and a `--dry-run`) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td (flag that identifies logs >2GB in /var/log and safely rotates them.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 581.5 Td (- Kubernetes triage: "Given this `kubectl describe pod` and last 40 lines of logs) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 568 Td (showing CrashLoopBackOff, list top 3 root causes and read-only verification commands.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 554.5 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 541 Td (Related Course: https://aisec.techclick.in/courses/ai-for-infrastructure-automation/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 527 Td (Interactive Simulator: https://aisec.techclick.in/simulators/infra-incident-auto-remediation/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000002862 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3008
+%%EOF

@@ -228,8 +228,11 @@ export function breadcrumbJsonLd(items) {
 
 export function renderCourseCard(course) {
   const badgeCls = levelBadgeClass(course.level);
+  const roleTag = course.role || 'AI Security';
+  const roleSlug = course.roleSlug || 'ai-security';
+  const feeText = course.pricePlaceholder ? `Fee: ${course.pricePlaceholder} · Live + Recorded` : SITE.feesLabel;
   return `
-<article class="card" data-course-card data-level="${esc(course.level.toLowerCase())}" data-search="${esc(`${course.code} ${course.title} ${course.summary} ${course.tools.join(' ')}`.toLowerCase())}">
+<article class="card" data-course-card data-level="${esc(roleSlug)}" data-search="${esc(`${course.code} ${course.title} ${roleTag} ${course.summary} ${course.tools.join(' ')}`.toLowerCase())}">
   <div class="card-meta">
     <span class="badge mono">${esc(course.code)}</span>
     <span class="badge ${badgeCls}">${esc(course.level)}</span>
@@ -237,12 +240,12 @@ export function renderCourseCard(course) {
   <h3><a href="/courses/${course.slug}/" style="color:var(--text);">${esc(course.title)}</a></h3>
   <p style="font-size:0.9rem;">${esc(course.summary)}</p>
   <ul class="tag-list">
+    <li class="tag">👤 ${esc(roleTag)}</li>
     <li class="tag">⏱ ${esc(course.duration)}</li>
-    <li class="tag">🧪 ${course.mappedLabs.length} Labs</li>
     <li class="tag">📚 ${course.modules.length} Modules</li>
   </ul>
   <div class="card-footer">
-    <span class="fee-line">${esc(SITE.feesLabel)}</span>
+    <span class="fee-line">${esc(feeText)}</span>
     <div class="btn-row" style="gap:8px;">
       <a class="btn btn-primary btn-sm" href="/courses/${course.slug}/">View Course</a>
       <a class="btn btn-secondary btn-sm" href="${course.pdfPath}" download>Syllabus PDF</a>
@@ -402,12 +405,12 @@ export function renderEnquiryForm({ id = 'training-enquiry-form', defaultCourse 
         <option value="AISEC-201 to 204 (Prompt, RAG, Agentic/MCP, Supply Chain)"${/^AISEC-2/.test(defaultCourse) ? ' selected' : ''}>AISEC-201 to 204 (Prompt, RAG, Agentic/MCP, Supply Chain)</option>
         <option value="AISEC-301 to 304 (Red Team, AI SOC, GRC, Cloud Controls)"${/^AISEC-3/.test(defaultCourse) ? ' selected' : ''}>AISEC-301 to 304 (Red Team, AI SOC, GRC, Cloud Controls)</option>
         <option value="AISEC-400 Capstone & Certification Prep"${defaultCourse === 'AISEC-400' ? ' selected' : ''}>AISEC-400 Capstone &amp; Certification Prep</option>
-        <option value="AIWORK-101: Practical AI for IT & Infra Ops"${defaultCourse === 'AIWORK-101' ? ' selected' : ''}>AIWORK-101: Practical AI for IT &amp; Infra Ops</option>
-        <option value="AIWORK-102: AI for Network & Cybersecurity Ops"${defaultCourse === 'AIWORK-102' ? ' selected' : ''}>AIWORK-102: AI for Network &amp; Cybersecurity Ops</option>
-        <option value="AIWORK-103: AI for Excel & Office Productivity"${defaultCourse === 'AIWORK-103' ? ' selected' : ''}>AIWORK-103: AI for Excel &amp; Office Productivity</option>
-        <option value="AIWORK-104: Business AI Migration Blueprint"${defaultCourse === 'AIWORK-104' ? ' selected' : ''}>AIWORK-104: Business AI Migration Blueprint</option>
-        <option value="AIWORK-105: Work Smart with No-Code AI Automation"${defaultCourse === 'AIWORK-105' ? ' selected' : ''}>AIWORK-105: Work Smart with No-Code AI Automation</option>
-        <option value="Corporate / AI SOC B2B Enquiry">Corporate / AI SOC B2B Enquiry</option>
+        <option value="AIW-01: AI for Everyone at Work"${defaultCourse === 'AIW-01' ? ' selected' : ''}>AIW-01: AI for Everyone at Work (Non-Technical)</option>
+        <option value="AIW-02: AI for Excel & Data Professionals"${defaultCourse === 'AIW-02' ? ' selected' : ''}>AIW-02: AI for Excel &amp; Data Professionals</option>
+        <option value="AIW-03: AI for Network & Security Operations (NOC/SOC)"${defaultCourse === 'AIW-03' ? ' selected' : ''}>AIW-03: AI for Network &amp; Security Ops (NOC/SOC)</option>
+        <option value="AIW-04: AI for Infrastructure & Cloud Automation"${defaultCourse === 'AIW-04' ? ' selected' : ''}>AIW-04: AI for Infrastructure &amp; Cloud Automation</option>
+        <option value="AIW-05: AI Business Transformation (Migrate to AI)"${defaultCourse === 'AIW-05' ? ' selected' : ''}>AIW-05: AI Business Transformation</option>
+        <option value="Corporate / Team AI Training">Corporate / Team AI Training</option>
       </select>
     </div>
   </div>

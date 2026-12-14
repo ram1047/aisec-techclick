@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3351 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | NETWORK & NOC) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (AI in NOC: Troubleshooting Flow) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. Collect & Sanitise Show Outputs / Syslog / tshark) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. AI Correlates Timestamps, BGP/OSPF & VPN Drops) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. Engineer Validates Root Cause & Rollback Plan) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. Execute in Change Window + Generate Clean PIR/RCA) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (Never paste raw production passwords, keys, or live public IPs) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (During a P1 network outage, NOC and L2/L3 network engineers waste precious minutes) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (scrolling through thousands of lines of syslog, BGP neighbor states, and IPSec Phase 1/2) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (debugs. This four-step workflow shows how to use AI safely under incident pressure.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (First, collect targeted `show` command outputs, syslog windows, or `tshark` summaries) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (and run a quick sanitisation pass to mask passwords, pre-shared keys, and sensitive) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (customer IPs. Second, feed the structured snippet to your AI assistant to correlate) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (timestamps, spot MTU mismatches, route flaps, or asymmetric NAT paths, and propose a) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (prioritized isolation checklist. Third, the network engineer verifies every CLI command) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (against vendor documentation and prepares an explicit rollback plan before touching) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (production routers or firewalls. Finally, once service is restored, AI converts the) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (war-room timeline into a clear, CAB-ready RCA and shift-handover summary in under two) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td (minutes.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 427 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 413.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 399.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/firewall-rule-risk-checker/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 385.5 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/network-troubleshooting-prompts/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003745 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3891
+%%EOF

@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3419 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK INFOGRAPHIC | AI BASICS) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (How an LLM Works \(Simple Flow\)) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 746 Td (Visual Architecture Flow) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 730 Td (  1. Your Prompt -> Split Into Tokens) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 716 Td (  2. Context Window + System Rules Loaded) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 702 Td (  3. Transformer Predicts Next Most-Likely Token) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 688 Td (  4. Guardrails Check Output -> Readable Reply) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 674 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 654.5 Td (Key Takeaway) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 638.5 Td (LLMs predict probable next tokens - always verify facts & numbers) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 624.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 605 Td (Plain-English Explanation) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 589 Td (Many working professionals assume an AI chatbot searches a secret database of verified) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 575.5 Td (facts like Google Search. In reality, a Large Language Model \(LLM\) works through a) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 562 Td (four-stage prediction flow. First, your message is broken into small word pieces called) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 548.5 Td (tokens. Next, the model combines your tokens with hidden system instructions and recent) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 535 Td (chat history inside its context window. Third, neural attention layers weigh) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 521.5 Td (relationships across every token and predict the most statistically likely next token,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 508 Td (one piece at a time. Finally, safety filters and formatting rules check the generated) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 494.5 Td (reply before displaying it to you. Understanding this simple flow immediately explains) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 481 Td (both the superpower and the main weakness of AI at work: LLMs are extraordinary at) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 467.5 Td (drafting, summarising, translating, and structuring patterns, yet they can still) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 454 Td (hallucinate plausible-sounding dates, formulas, or legal clauses when context is) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 440.5 Td (missing. Give clear context, keep outputs verifiable, and always fact-check critical) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 427 Td (figures.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 413.5 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 400 Td (Related Course: https://aisec.techclick.in/courses/ai-for-everyone-at-work/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 386 Td (Interactive Simulator: https://aisec.techclick.in/simulators/prompt-builder-scorer/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 372 Td (Free Cheatsheet: https://aisec.techclick.in/cheatsheets/50-prompts-daily-office-work/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003813 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3959
+%%EOF

@@ -1,0 +1,123 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5859 >>
+stream
+0.043 0.075 0.141 rg 0 742 612 50 re f
+1 1 1 rg BT /F2 13 Tf 42 764 Td (TechClick AI Security Academy | aisec.techclick.in) Tj ET
+0.133 0.827 0.933 rg BT /F1 9 Tf 42 750 Td (TechClick Infosec Pvt Ltd - Lucknow, India) Tj ET
+0.04 0.08 0.16 rg BT /F2 15 Tf 42 718 Td (AIW-04: AI for Infrastructure & Cloud Engineers \(Automate Your Infra\)) Tj ET
+0.03 0.45 0.56 rg BT /F2 9.5 Tf 42 698 Td (Level: Intermediate  |  Duration: 6 Weeks \(32 Hours\)  |  Modes: Live Instructor-Led, Recorded Self-Paced, Corporate) Tj ET
+0.25 0.30 0.40 rg BT /F1 9.5 Tf 42 683 Td (Fees: ping us on WhatsApp / email  |  WhatsApp: +91-92772-29456  |  support@techclick.in) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 667 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 661 Td (Course Overview) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 645 Td (Automate your Linux, Windows, Cloud, and Kubernetes infrastructure with AI - from) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 632 Td (Terraform/Ansible generation and AIOps self-healing to MCP agents with safe) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 619 Td (human-approval gates.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 606 Td (Prerequisites: Working experience with Linux or Windows server administration and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 593 Td (basic cloud/container concepts.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 580 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 574 Td (Curriculum Modules) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 558 Td (Module 1: AIOps Fundamentals - Monitoring, Anomaly Detection & Self-Healing) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 545 Td (- How AIOps correlates metrics, logs, and traces across hybrid infrastructure) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 532 Td (- Alert deduplication, root-cause grouping, and safe self-healing boundaries) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 519 Td (- Preventing automation loops that make outages worse) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 506 Td (Module 2: Terraform & Ansible Generation and Review with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 493 Td (- Drafting modular Terraform configs for VPCs, VMs, storage, and IAM with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 480 Td (- Generating idempotent Ansible playbooks for patching, hardening, and drift checks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 467 Td (- Running `terraform plan`, `tflint`, `checkov`, and `ansible --check` as mandatory) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 454 Td (safety gates) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 441 Td (Module 3: AI for Linux/Windows Administration & Scripting \(Bash, PowerShell, Python\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 428 Td (- Writing safe Bash and PowerShell scripts for disk cleanup, service checks, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 415 Td (AD/user audits) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 402 Td (- Converting cryptic journalctl, Event Viewer, and cron errors into actionable fixes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 389 Td (- Adding dry-run flags, logging, and error handling to every AI-written script) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 376 Td (Module 4: Kubernetes & Docker Troubleshooting with AI) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 363 Td (- Diagnosing CrashLoopBackOff, ImagePullBackOff, OOMKilled, and Ingress/CoreDNS faults) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 350 Td (- Reviewing Dockerfiles and K8s manifests for resource limits and security contexts) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 337 Td (- Generating clean Helm values and rollback commands rapidly) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 324 Td (Module 5: Building AI Agents for Infra Tasks - MCP Servers, Tool Calling & Approvals) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 311 Td (- How Model Context Protocol \(MCP\) connects LLMs to read-only vs. write infra tools) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 298 Td (- Least-privilege service accounts, scoped tokens, and blast-radius limits) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 285 Td (- Designing mandatory Human-in-the-Loop \(HITL\) approval gates before any production) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 272 Td (change) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 259 Td (Module 6: n8n / LangGraph Workflows - Ticket -> Diagnose -> Fix -> Report) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 246 Td (- Wiring monitoring alerts \(Prometheus/Grafana/CloudWatch\) into an n8n or LangGraph) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 233 Td (pipeline) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 220 Td (- Automated read-only diagnostics attached directly to the Jira/ServiceNow ticket) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 207 Td (- Post-fix verification and automated stakeholder report generation) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 194 Td (Module 7: Legacy Infra to AI-Ready Infra - Assessment & Migration Roadmap) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 181 Td (- Evaluating on-prem/VMware/legacy environments for AI readiness \(logging, APIs, CMDB\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 168 Td (- Incremental modernisation without ripping and replacing working systems) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 155 Td (- Prioritising high-toil workflows for fast operational payback) Tj ET
+0.08 0.11 0.18 rg BT /F2 10 Tf 42 142 Td (Module 8: Running AI in Production - Cost, Monitoring, Logging & Access Control) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 129 Td (- Token budgets, caching, model routing \(small fast model vs. reasoning model\)) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 116 Td (- Immutable audit trails of every prompt, tool call, and approval decision) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 103 Td (- RBAC, secret management, and incident kill-switches for infra agents) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 1/2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2472 >>
+stream
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 756 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 750 Td (Learning Outcomes) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 734 Td (* Apply AIOps monitoring, alert correlation, and anomaly detection to reduce midnight) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 721 Td (pager noise.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 708 Td (* Generate, review, and harden Terraform modules and Ansible playbooks with AI while) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 695 Td (catching drift and misconfigurations.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 682 Td (* Automate Linux and Windows administration using AI-assisted Bash, PowerShell, and) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 669 Td (Python scripts.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 656 Td (* Diagnose Kubernetes CrashLoopBackOff, OOMKilled, DNS, and Docker networking issues) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 643 Td (rapidly with AI.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 630 Td (* Design safe infra AI agents using MCP servers, scoped tool calling, and mandatory) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 617 Td (human-in-the-loop approvals.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 604 Td (* Build an end-to-end ticket -> diagnose -> approve -> remediate -> report workflow with) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 591 Td (cost and access controls.) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 578 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 572 Td (Tools & Frameworks) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 556 Td (Terraform, Ansible, Linux Bash, Windows PowerShell, Docker & Kubernetes, MCP Servers,) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 543 Td (n8n / LangGraph, Prometheus / Grafana) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 530 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 524 Td (Mapped NovaFin Bank Guided Labs) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 508 Td (- Lab 10: Containing Agent Excessive Agency with HITL & Scoped Tools) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 495 Td (- Lab 11: Defeating MCP Tool Poisoning & Schema Rug-Pulls) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 482 Td () Tj ET
+0.42 0.16 0.85 rg BT /F2 12 Tf 42 476 Td (Aligned Certifications) Tj ET
+0.08 0.11 0.18 rg BT /F1 10 Tf 42 460 Td (CompTIA SecAI+ \(CY0-001\), TechClick AI Infrastructure Automation Certificate) Tj ET
+0.4 0.45 0.55 rg BT /F1 8 Tf 42 28 Td (TechClick Infosec Pvt Ltd | WhatsApp: +91-92772-29456 | support@techclick.in | Fees: ping us on WhatsApp / email | Page 2/2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000006177 00000 n 
+0000006313 00000 n 
+0000008837 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8973
+%%EOF

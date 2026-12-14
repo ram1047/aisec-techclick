@@ -18,9 +18,10 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Build Syllabus PDFs & Static Site
+      - name: Build Syllabus PDFs, Cheatsheet/Infographic PDFs & Static Site
         run: |
           node scripts/build-syllabi.mjs
+          node scripts/build-pdfs-v2.mjs
           node scripts/build.mjs
 
       - name: Deploy to Cloudflare

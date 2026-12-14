@@ -25,7 +25,6 @@ export const SITE = {
   social: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/techclick-infosec', icon: 'linkedin' },
     { label: 'YouTube', href: 'https://www.youtube.com/@techclick', icon: 'youtube' },
-    { label: 'GitHub', href: 'https://github.com/ram1047', icon: 'github' },
     { label: 'X', href: 'https://x.com/techclick_in', icon: 'x' },
   ],
   sisterSites: [
@@ -37,24 +36,26 @@ export const SITE = {
   ],
 };
 
-// All 14 required navigation links
+// Primary & More navigation links
 export const PRIMARY_NAV = [
   { label: 'Home', href: '/' },
   { label: 'Courses', href: '/courses/' },
-  { label: 'Certifications', href: '/certifications/' },
-  { label: 'Syllabus', href: '/syllabus/' },
-  { label: 'AI Attack Simulator', href: '/simulator/' },
+  { label: 'Simulators', href: '/simulators/' },
+  { label: 'Infographics', href: '/infographics/' },
+  { label: 'Cheatsheets', href: '/cheatsheets/' },
+  { label: 'Blog', href: '/blog/' },
   { label: '25 Labs', href: '/labs/' },
-  { label: 'Roadmaps', href: '/roadmaps/' },
-  { label: 'Top 50 Q&A', href: '/interview-qa/' },
+  { label: 'Support', href: '/support/' },
 ];
 
 export const MORE_NAV = [
-  { label: 'Blog', href: '/blog/' },
-  { label: 'Infographics', href: '/infographics/' },
-  { label: 'AI SOC Services', href: '/ai-soc-services/' },
-  { label: 'Placement', href: '/placement/' },
-  { label: 'Support', href: '/support/' },
+  { label: 'Certifications', href: '/certifications/' },
+  { label: 'Master Syllabus & PDFs', href: '/syllabus/' },
+  { label: 'AI Attack Simulator (Classic)', href: '/simulator/' },
+  { label: 'Career Roadmaps', href: '/roadmaps/' },
+  { label: 'Top 50 Interview Q&A', href: '/interview-qa/' },
+  { label: 'AI SOC Services (B2B)', href: '/ai-soc-services/' },
+  { label: 'Placement Support', href: '/placement/' },
   { label: 'Training Enquiry', href: '/enquiry/' },
 ];
 

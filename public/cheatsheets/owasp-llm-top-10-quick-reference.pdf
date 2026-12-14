@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 3373 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | NETWORK & SECURITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (OWASP LLM Top 10 Quick Reference) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (Keep this 1-page TechClick OWASP LLM Top 10 quick reference handy during architecture) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (reviews, security audits, and interviews. It summarises LLM01 through LLM10 in plain) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (English alongside the concrete engineering controls required to stop each risk.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 692 Td (LLM01 - LLM10 Risks & Controls at a Glance) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 676 Td (- LLM01 Prompt Injection: Separate instructions from data; never put secrets in) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (prompts; enforce least privilege.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (- LLM02 Sensitive Info Disclosure: Redact PII before prompts/embeddings; apply output) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (DLP.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (- LLM03 Supply Chain: Use Safetensors over pickle; scan models & plugins; maintain an) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (AI-BOM.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td (- LLM04 Data & Model Poisoning: Verify provenance of training/RAG documents; monitor) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 581.5 Td (drift.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 568 Td (- LLM05 Improper Output Handling: Treat LLM output as untrusted - encode/sanitise) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 554.5 Td (before HTML/SQL/shell.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 541 Td (- LLM06 Excessive Agency: Minimal tool scopes + mandatory Human-in-the-Loop \(HITL\) for) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 527.5 Td (write actions.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 514 Td (- LLM07 System Prompt Leakage: Assume prompts can leak; keep auth and business logic) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 500.5 Td (in backend code.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 487 Td (- LLM08 Vector & Embedding Weaknesses: Enforce pre-retrieval document ACLs in vector) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 473.5 Td (DB.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 460 Td (- LLM09 Misinformation: Ground answers in citations \(RAG\) and require human) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 446.5 Td (verification on critical claims.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 433 Td (- LLM10 Unbounded Consumption: Enforce rate limits, max_tokens caps, and monthly) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 419.5 Td (budget alerts.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 406 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 392.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 378.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/prompt-injection-playground/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000003767 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3913
+%%EOF

@@ -1,7 +1,8 @@
-// All 16 structured courses for TechClick AI Security Academy (aisec.techclick.in)
-// 11 Core AI Security courses (AISEC-101 to AISEC-400) + 5 Applied AI for Infra, NetSec Ops, Excel & Business courses (AIWORK-101 to AIWORK-105).
+// All 16 structured courses for TechClick AI Security & AI Adoption Academy (aisec.techclick.in)
+// 5 "AI for Work" role-based courses (AIW-01 to AIW-05) + 11 Core AI Security courses (AISEC-101 to AISEC-400).
+import { AI_WORK_COURSES } from './ai-work-courses.mjs';
 
-export const COURSES = [
+export const AISEC_COURSES = [
   {
     code: 'AISEC-101',
     slug: 'aisec-101',
@@ -326,152 +327,19 @@ export const COURSES = [
     certsMapped: ['CompTIA SecAI+ (CY0-001)', 'ISACA AAISM', 'IAPP AIGP', 'CAISP'],
     pdfPath: '/syllabi/AISEC-400-syllabus.pdf',
   },
-  {
-    code: 'AIWORK-101',
-    slug: 'aiwork-101',
-    title: 'Practical AI for Everyday IT & Infrastructure Operations',
-    level: 'Beginner',
-    duration: '14 Hours (3 Weeks)',
-    delivery: ['Self-Paced', 'Live Instructor-Led', 'Corporate'],
-    summary: 'Built for everyday IT, cloud, Linux/Windows, and infrastructure engineers who want to use AI safely on their existing infra — automating scripts, runbooks, incident RCA, and daily ops without needing ML coding.',
-    prerequisites: 'Working in IT support, system administration, or infrastructure operations. No AI or programming background needed.',
-    modules: [
-      { title: 'Module 1: AI Fundamentals for Infrastructure Teams', topics: ['How to choose between ChatGPT, Claude, Gemini, Copilot & local Ollama', 'Safe prompting rules: sanitizing IPs, hostnames, secrets, and customer data', 'Building a personal AI prompt library for daily infra tasks'] },
-      { title: 'Module 2: Automating Scripts, Configs & Troubleshooting', topics: ['Generating & debugging Bash, PowerShell, Python, Ansible, and Terraform safely', 'Turning cryptic server/event logs into structured root-cause summaries', 'Peer-reviewing AI-generated configs before touching production'] },
-      { title: 'Module 3: SOPs, Documentation & Ticket Acceleration', topics: ['Auto-drafting change-management plans, rollback steps, and post-mortems', 'Summarizing long email/ticket threads and vendor advisories in seconds', 'Creating reusable runbooks and onboarding docs for junior admins'] },
-      { title: 'Module 4: Private & Low-Cost AI on Your Own Infra', topics: ['Running local open-weight models on laptops/VMs with zero data egress', 'Connecting internal wikis and runbooks to a private RAG assistant', 'Measuring weekly hours saved per engineer'] },
-    ],
-    outcomes: [
-      'Cut routine scripting, log-triage, and documentation time by 50%+ using repeatable AI workflows.',
-      'Use AI on live infrastructure safely without leaking credentials, configs, or proprietary data.',
-      'Deploy a private, zero-leak local AI assistant for internal SOPs and troubleshooting.',
-    ],
-    tools: ['ChatGPT / Claude / Gemini', 'Local Ollama', 'Bash / PowerShell / Terraform', 'Infra Prompt Playbook', 'Data Sanitization Checklist'],
-    mappedLabs: [
-      { num: 1, title: 'Discover & Inventory NovaFin AI Assets', href: '/labs/lab-01/' },
-      { num: 6, title: 'Sensitive Data & PII Leakage Audit', href: '/labs/lab-06/' },
-    ],
-    mappedQa: ['Q1: What makes securing LLMs different from securing classic web apps?', 'Q5: What is Shadow AI and why do traditional proxies miss it?'],
-    certsMapped: ['CompTIA SecAI+ (CY0-001)'],
-    pdfPath: '/syllabi/AIWORK-101-syllabus.pdf',
-  },
-  {
-    code: 'AIWORK-102',
-    slug: 'aiwork-102',
-    title: 'AI for Network Security & Cybersecurity Operations Engineers',
-    level: 'Intermediate',
-    duration: '18 Hours (4 Weeks)',
-    delivery: ['Self-Paced', 'Live Instructor-Led', 'Corporate'],
-    summary: 'Supercharge daily firewall, SASE, ZTNA, and SOC operations with AI — audit complex firewall rules, accelerate PCAP/log triage, generate KQL/SPL/Sigma/YARA detections, and automate L1/L2 security workflows.',
-    prerequisites: 'Active Network Security Engineer, Firewall/SASE Admin, or SOC Analyst (L1–L3).',
-    modules: [
-      { title: 'Module 1: AI-Assisted Firewall, SASE & Network Audits', topics: ['Reviewing Palo Alto, Fortinet, Cisco, and Zscaler policies for shadow/over-permissive rules', 'Generating change-request impact notes, NAT/VPN troubleshooting checklists, and HLD/LLD summaries', 'Zero-leak prompt hygiene for IPs, certificates, and internal topologies'] },
-      { title: 'Module 2: Faster SOC Alert Triage & Detection Engineering', topics: ['Drafting and tuning SIEM queries (Splunk SPL, Microsoft Sentinel KQL, Elastic) with AI', 'Writing Sigma and YARA rules from raw threat-intel advisories', 'Summarizing multi-stage attack timelines for L2/L3 escalation and CISO updates'] },
-      { title: 'Module 3: Phishing, PCAP & Threat-Intel Enrichment', topics: ['Using AI to analyze suspicious headers, obfuscated scripts, and IOCs safely', 'Turning raw Wireshark/PCAP summaries into clear root-cause explanations', 'Validating AI findings to eliminate hallucinations in incident response'] },
-      { title: 'Module 4: Automating Repetitive NetSec & SOC Tasks', topics: ['Building AI-assisted SOAR playbooks with human-in-the-loop approval', 'Auto-generating compliance evidence and weekly security posture digests', 'Hands-on AI SOC triage workflow walkthrough'] },
-    ],
-    outcomes: [
-      'Generate accurate KQL, SPL, Sigma, and YARA rules and audit firewall/SASE configs in a fraction of the time.',
-      'Accelerate SOC triage, phishing investigation, and incident reporting while maintaining strict operational security.',
-      'Automate high-volume repetitive NetSec/SOC tickets without adding headcount.',
-    ],
-    tools: ['TechClick AI SOC Triage Simulator', 'KQL / SPL / Sigma / YARA Generators', 'Firewall & SASE Audit Prompts', 'MITRE ATT&CK + ATLAS Mapping'],
-    mappedLabs: [
-      { num: 18, title: 'SIEM Detection Rules for Prompt Injection & Tool Abuse', href: '/labs/lab-18/' },
-      { num: 19, title: 'AI Incident Response Playbook Execution', href: '/labs/lab-19/' },
-      { num: 21, title: 'SASE & Shadow AI Governance Controls', href: '/labs/lab-21/' },
-    ],
-    mappedQa: ['Q36: What telemetry should an AI SOC log for every LLM interaction?', 'Q47: How do SASE platforms stop Shadow AI data leakage?'],
-    certsMapped: ['CompTIA SecAI+ (CY0-001)', 'CAISP'],
-    pdfPath: '/syllabi/AIWORK-102-syllabus.pdf',
-  },
-  {
-    code: 'AIWORK-103',
-    slug: 'aiwork-103',
-    title: 'AI for Excel, Reporting & Office Productivity Mastery',
-    level: 'Beginner',
-    duration: '12 Hours (3 Weeks)',
-    delivery: ['Self-Paced', 'Live Instructor-Led', 'Corporate'],
-    summary: 'Turn hours of manual Excel formulas, data cleanup, MIS reporting, presentations, and emails into minutes. Designed for Excel users, analysts, finance, HR, operations, and managers — zero coding required.',
-    prerequisites: 'Basic familiarity with Microsoft Excel or Google Sheets and day-to-day office tools.',
-    modules: [
-      { title: 'Module 1: Instant Excel Formulas, Lookups & Error Fixing', topics: ['Generating XLOOKUP, INDEX-MATCH, SUMIFS, dynamic arrays, and nested IFs from plain English', 'Explaining and fixing inherited broken spreadsheets in seconds', 'Handling Indian GST, payroll, reconciliation, and MIS sheet logic accurately'] },
-      { title: 'Module 2: Data Cleaning, Power Query & VBA/Script Automation', topics: ['Cleaning messy exports, duplicates, inconsistent dates, and multi-sheet merges with AI', 'Generating safe Power Query M steps, Excel VBA macros, and Google Apps Scripts', 'Verifying AI-generated calculations so financial numbers stay 100% accurate'] },
-      { title: 'Module 3: Automated Dashboards, Charts & Executive Slides', topics: ['Turning raw tables into KPI summaries, trend insights, and board-ready commentary', 'Converting spreadsheet takeaways into structured PowerPoint decks & Word reports', 'Privacy rules: masking client names, salaries, and PAN/Aadhaar data before prompting'] },
-      { title: 'Module 4: Daily Email, Meeting & Document Productivity', topics: ['Drafting crisp executive emails, proposals, SOPs, and vendor comparisons', 'Turning meeting transcripts into action items, owners, and follow-up trackers', 'Personal productivity stack for saving 10+ hours every week'] },
-    ],
-    outcomes: [
-      'Build complex Excel formulas, Power Query transforms, and VBA/Apps Script automations without memorizing syntax.',
-      'Clean raw business datasets and produce executive dashboards, reports, and slide decks in minutes.',
-      'Protect confidential financial and HR spreadsheet data while using AI tools daily.',
-    ],
-    tools: ['Microsoft Excel / Copilot', 'Google Sheets + Apps Script', 'Power Query & VBA', 'ChatGPT / Claude Data Analysis', 'PII Masking Templates'],
-    mappedLabs: [
-      { num: 6, title: 'Sensitive Data & PII Leakage Audit', href: '/labs/lab-06/' },
-    ],
-    mappedQa: ['Q5: What is Shadow AI and why do traditional proxies miss it?', 'Q18: How do you prevent sensitive PII from leaking into third-party AI tools?'],
-    certsMapped: ['CompTIA SecAI+ (CY0-001)'],
-    pdfPath: '/syllabi/AIWORK-103-syllabus.pdf',
-  },
-  {
-    code: 'AIWORK-104',
-    slug: 'aiwork-104',
-    title: 'Business AI Migration: Move Your Business to AI Step by Step',
-    level: 'Beginner',
-    duration: '16 Hours (4 Weeks)',
-    delivery: ['Self-Paced', 'Live Instructor-Led', 'Corporate'],
-    summary: 'A practical blueprint for business owners, founders, SMEs, and managers to migrate traditional business operations into AI — cutting manual overhead, choosing budget-friendly AI tools, and scaling safely.',
-    prerequisites: 'Business owners, founders, department heads, or consultants. No technical background required.',
-    modules: [
-      { title: 'Module 1: AI Readiness Audit & High-ROI Use-Case Mapping', topics: ['Auditing sales, support, finance, HR, marketing, and ops to find top time-wasters', 'Scoring quick wins vs. long-term transformations (ROI & cost calculator)', 'Avoiding expensive AI hype traps and vendor lock-in'] },
-      { title: 'Module 2: 30 / 60 / 90-Day Business AI Migration Blueprint', topics: ['Phase 1 (30d): Team productivity, SOPs, email, proposals & internal knowledge base', 'Phase 2 (60d): Customer support chatbot, WhatsApp lead routing & CRM automation', 'Phase 3 (90d): Multi-department AI workflows, KPI tracking & cost governance'] },
-      { title: 'Module 3: Choosing the Right AI Stack on a Lean Budget', topics: ['Comparing SaaS AI suites vs. API/pay-as-you-go vs. self-hosted open models', 'Building a company knowledge assistant trained on your own catalogs, policies & FAQs', 'Controlling monthly token spend and avoiding surprise cloud bills'] },
-      { title: 'Module 4: Team Adoption, Security & Legal Compliance', topics: ['Writing a simple 1-page Company AI Usage Policy your staff will actually follow', 'Protecting customer records under India DPDP Act & global privacy rules', 'Upskilling existing employees instead of hiring expensive specialists'] },
-    ],
-    outcomes: [
-      'Deliver a complete 30/60/90-day AI migration roadmap tailored to your own business.',
-      'Migrate customer enquiries, internal knowledge, and reporting onto lean, budget-friendly AI systems.',
-      'Roll out AI across your team safely with clear data-privacy rules and measurable ROI.',
-    ],
-    tools: ['Business AI Readiness Scorecard', '30/60/90-Day Migration Kit', 'AI ROI & Token Budget Calculator', '1-Page Company AI Policy Template'],
-    mappedLabs: [
-      { num: 1, title: 'Discover & Inventory NovaFin AI Assets', href: '/labs/lab-01/' },
-      { num: 23, title: 'NIST AI RMF Risk Register & Governance Plan', href: '/labs/lab-23/' },
-    ],
-    mappedQa: ['Q41: How do NIST AI RMF and ISO/IEC 42001 help businesses adopt AI safely?', 'Q43: What does India’s DPDP Act require when businesses use AI on customer data?'],
-    certsMapped: ['IAPP AIGP', 'ISACA AAISM'],
-    pdfPath: '/syllabi/AIWORK-104-syllabus.pdf',
-  },
-  {
-    code: 'AIWORK-105',
-    slug: 'aiwork-105',
-    title: 'Work Smart with Less Resources: No-Code AI Automation & Agents',
-    level: 'Intermediate',
-    duration: '16 Hours (4 Weeks)',
-    delivery: ['Self-Paced', 'Live Instructor-Led', 'Corporate'],
-    summary: 'Do the work of a 5-person team with lean resources. Build 24/7 no-code AI automations and practical AI agents that handle leads, WhatsApp/email follow-ups, invoicing, ticket routing, and daily reports automatically.',
-    prerequisites: 'Basic comfort with web apps, spreadsheets, and email. No coding required (low-code examples included).',
-    modules: [
-      { title: 'Module 1: Designing Lean High-Leverage AI Workflows', topics: ['Breaking repetitive daily tasks into Trigger -> AI Step -> Action pipelines', 'Selecting the right automation engine: n8n, Make, Zapier, or Cloudflare Workers', 'Human-in-the-loop (HITL) approvals so automation never sends embarrassing mistakes'] },
-      { title: 'Module 2: Automating Leads, WhatsApp, Email & Customer Support', topics: ['Auto-qualifying website & form leads and routing hot enquiries to WhatsApp/CRM', 'Building a FAQ + document-backed AI assistant that answers 80% of routine queries', 'Automated follow-up sequences, appointment scheduling, and ticket categorization'] },
-      { title: 'Module 3: Back-Office, Invoice, Content & Reporting Automation', topics: ['Extracting data from PDFs/invoices directly into Google Sheets or accounting tables', 'Auto-generating weekly business digests, social posts, and client status updates', 'Connecting Slack, Teams, Gmail, Drive, and Notion into one automated hub'] },
-      { title: 'Module 4: Practical AI Agents & Cost/Safety Guardrails', topics: ['Giving AI agents scoped tool access with strict rate limits and audit logs', 'Monitoring failures, fallback alerts, and keeping API costs ultra-low', 'Capstone: launch 3 live automations for your own job or business'] },
-    ],
-    outcomes: [
-      'Build and run 3+ production no-code AI automations that eliminate hours of manual repetitive work every day.',
-      'Operate leanly with fewer resources by delegating lead triage, reporting, and document extraction to AI workflows.',
-      'Keep every automation reliable, low-cost, and protected with human-in-the-loop safety guardrails.',
-    ],
-    tools: ['n8n / Make / Zapier', 'Google Workspace & M365 Automation', 'WhatsApp & CRM Webhooks', 'Cloudflare Workers AI', 'TechClick Guardrail Builder'],
-    mappedLabs: [
-      { num: 10, title: 'Containing Agent Excessive Agency with HITL & Scoped Tools', href: '/labs/lab-10/' },
-      { num: 17, title: 'Deploying Input/Output Guardrails & Rate Limits', href: '/labs/lab-17/' },
-    ],
-    mappedQa: ['Q21: What is Excessive Agency in AI agents and how does HITL prevent damage?', 'Q48: What problems does Cloudflare AI Gateway solve for security teams?'],
-    certsMapped: ['CompTIA SecAI+ (CY0-001)', 'CAISP'],
-    pdfPath: '/syllabi/AIWORK-105-syllabus.pdf',
-  },
 ];
+
+export const COURSES = [
+  ...AI_WORK_COURSES,
+  ...AISEC_COURSES.map((c) => ({
+    ...c,
+    track: 'AI Security',
+    role: 'AI Security',
+    roleSlug: 'ai-security',
+  })),
+];
+
+export { AI_WORK_COURSES };
 
 export function getCourseBySlug(slug) {
   return COURSES.find((c) => c.slug === slug);

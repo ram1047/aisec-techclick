@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
+endobj
+6 0 obj
+<< /Length 2230 >>
+stream
+0.031 0.055 0.141 rg 0 778 595 64 re f
+1 1 1 rg 455 793 112 32 re f
+0.114 0.306 0.847 rg BT /F3 15 Tf 474 804 Td (TechClick) Tj ET
+0.133 0.827 0.933 rg BT /F2 9 Tf 36 822 Td (TECHCLICK CHEATSHEET | INFRA & CLOUD) Tj ET
+1 1 1 rg BT /F2 13 Tf 36 798 Td (AI Agent Design Checklist \(Tools, Permissions, Approvals, Logg) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 752 Td (Before putting any AI agent into production for IT ops, SOC, or business workflows, walk) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 738.5 Td (through this TechClick AI Agent Design Checklist covering tool scoping, MCP pinning,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 725 Td (human-in-the-loop approvals, rate limits, kill switches, and immutable audit logging.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 711.5 Td () Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 692 Td (4 Pillars of Safe Agent Design) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 676 Td (- Tools & MCP: Separate read-only diagnostic tools from write tools; pin MCP tool) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 662.5 Td (schemas with checksums.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 649 Td (- Permissions: Issue short-lived, user-scoped OAuth tokens - never give an agent) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 635.5 Td (shared admin/root keys.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 622 Td (- Approvals \(HITL\): Pause before any destructive, external-sending, financial, or) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 608.5 Td (firewall-change action.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 595 Td (- Logging & Kill Switch: Log prompt hash, tool name, arguments, approver ID, and) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 581.5 Td (outcome to SIEM; keep a 1-click disable switch.) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 568 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 554.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-infrastructure-automation/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 540.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/ai-agent-workflow-builder/) Tj ET
+0.88 0.91 0.95 rg 0 0 595 36 re f
+0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000342 00000 n 
+0000002624 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2770
+%%EOF
