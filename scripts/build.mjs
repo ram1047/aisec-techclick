@@ -60,6 +60,8 @@ fs.mkdirSync(assetsDir, { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src', 'styles', 'design-system.css'), path.join(assetsDir, 'design-system.css'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'theme-init.js'), path.join(assetsDir, 'theme-init.js'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'app.js'), path.join(assetsDir, 'app.js'));
+fs.copyFileSync(path.join(ROOT, 'src', 'client', 'ai-bg.js'), path.join(assetsDir, 'ai-bg.js'));
+fs.copyFileSync(path.join(ROOT, 'src', 'client', 'ai-chat.js'), path.join(assetsDir, 'ai-chat.js'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'simulators.js'), path.join(assetsDir, 'simulators.js'));
 fs.copyFileSync(path.join(ROOT, 'src', 'client', 'infographics.js'), path.join(assetsDir, 'infographics.js'));
 
