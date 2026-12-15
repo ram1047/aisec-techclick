@@ -166,27 +166,120 @@
     });
   }
 
-  // 7. Enquiry Forms (Honeypot + Client Rate Limit + WhatsApp/Email dispatch)
+  // 7. Enquiry Forms (Voice Recording via MediaRecorder + File Upload + Live /api/submit-enquiry -> Email & ai.techclick.in/admin + WhatsApp)
   var lastSubmitTs = 0;
   document.querySelectorAll('[data-enquiry-form]').forEach(function (form) {
-    var chosenChannel = 'whatsapp';
+    var chosenChannel = 'api';
+    var recordedBlob = null;
+    var mediaRecorder = null;
+    var mediaStream = null;
+    var recTimerId = null;
+    var recSeconds = 0;
+
+    var recToggle = form.querySelector('[data-rec-toggle]');
+    var recTimer = form.querySelector('[data-rec-timer]');
+    var recClear = form.querySelector('[data-rec-clear]');
+    var recPreview = form.querySelector('[data-rec-preview]');
+    var recFileInput = form.querySelector('[data-rec-file]');
+    var statusEl = form.querySelector('[data-form-status]');
+
+    function fmtSec(s) {
+      var m = Math.floor(s / 60);
+      var r = s % 60;
+      return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+    }
+    function stopStream() {
+      if (recTimerId) { clearInterval(recTimerId); recTimerId = null; }
+      if (mediaStream) {
+        mediaStream.getTracks().forEach(function (tr) { tr.stop(); });
+        mediaStream = null;
+      }
+    }
+    function clearRecording() {
+      stopStream();
+      recordedBlob = null;
+      if (recPreview) { recPreview.src = ''; recPreview.style.display = 'none'; }
+      if (recClear) recClear.style.display = 'none';
+      if (recTimer) recTimer.textContent = '';
+      if (recToggle) recToggle.textContent = '🎙 Record Voice Note';
+      if (recFileInput) recFileInput.value = '';
+    }
+
+    if (recClear) recClear.addEventListener('click', clearRecording);
+
+    if (recFileInput) {
+      recFileInput.addEventListener('change', function () {
+        if (recFileInput.files && recFileInput.files[0]) {
+          recordedBlob = null;
+          if (recPreview) {
+            recPreview.src = URL.createObjectURL(recFileInput.files[0]);
+            recPreview.style.display = 'block';
+          }
+          if (recClear) recClear.style.display = 'inline-flex';
+          if (recTimer) recTimer.textContent = 'File ready (' + Math.round(recFileInput.files[0].size / 1024) + ' KB)';
+        }
+      });
+    }
+
+    if (recToggle) {
+      recToggle.addEventListener('click', function () {
+        if (mediaRecorder && mediaRecorder.state === 'recording') {
+          mediaRecorder.stop();
+          return;
+        }
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+          if (statusEl) statusEl.textContent = 'Browser mic recording is not supported here — please use the file upload button below.';
+          return;
+        }
+        navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+          mediaStream = stream;
+          var chunks = [];
+          var mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : (MediaRecorder.isTypeSupported('audio/webm') ? 'audio/webm' : '');
+          mediaRecorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+          mediaRecorder.ondataavailable = function (ev) { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+          mediaRecorder.onstop = function () {
+            stopStream();
+            recordedBlob = new Blob(chunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+            if (recFileInput) recFileInput.value = '';
+            if (recPreview) {
+              recPreview.src = URL.createObjectURL(recordedBlob);
+              recPreview.style.display = 'block';
+            }
+            if (recClear) recClear.style.display = 'inline-flex';
+            if (recToggle) recToggle.textContent = '🎙 Re-record Voice Note';
+            if (recTimer) recTimer.textContent = 'Recorded ' + fmtSec(recSeconds) + ' (' + Math.round(recordedBlob.size / 1024) + ' KB)';
+          };
+          recSeconds = 0;
+          if (recTimer) recTimer.textContent = '● Recording 00:00';
+          recToggle.textContent = '⏹ Stop Recording';
+          mediaRecorder.start();
+          recTimerId = setInterval(function () {
+            recSeconds++;
+            if (recTimer) recTimer.textContent = '● Recording ' + fmtSec(recSeconds);
+            if (recSeconds >= 300 && mediaRecorder && mediaRecorder.state === 'recording') mediaRecorder.stop();
+          }, 1000);
+        }).catch(function () {
+          if (statusEl) statusEl.textContent = 'Microphone permission denied — you can still upload an audio/video file below or submit text.';
+        });
+      });
+    }
+
     form.querySelectorAll('button[data-channel]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        chosenChannel = btn.getAttribute('data-channel') || 'whatsapp';
+        chosenChannel = btn.getAttribute('data-channel') || 'api';
       });
     });
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var statusEl = form.querySelector('[data-form-status]');
       var hp = form.querySelector('input[name="website"]');
       if (hp && hp.value.trim() !== '') {
         if (statusEl) statusEl.textContent = 'Submission blocked.';
         return;
       }
       var now = Date.now();
-      if (now - lastSubmitTs < 8000) {
-        if (statusEl) statusEl.textContent = 'Please wait a few seconds before sending another enquiry.';
+      if (now - lastSubmitTs < 5000) {
+        if (statusEl) statusEl.textContent = 'Please wait a few seconds before submitting again.';
         return;
       }
       var name = (form.querySelector('[name="name"]') || {}).value || '';
@@ -201,25 +294,61 @@
         return;
       }
       lastSubmitTs = now;
-      var text =
-        'Hi TechClick AI Security Academy,\n' +
-        'Name: ' + name.trim() + '\n' +
-        'Phone: ' + phone.trim() + '\n' +
-        'Email: ' + email.trim() + '\n' +
-        'Course/Track: ' + course + '\n' +
-        'Mode: ' + mode + '\n' +
-        (notes.trim() ? 'Notes: ' + notes.trim() + '\n' : '') +
-        'Please share batch details and fees.';
 
-      if (chosenChannel === 'email') {
-        var mailHref = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('AI Security Academy Enquiry — ' + course) + '&body=' + encodeURIComponent(text);
-        window.location.href = mailHref;
-        if (statusEl) statusEl.textContent = 'Opening your email client to send enquiry to ' + CONTACT_EMAIL + '.';
-      } else {
+      if (chosenChannel === 'whatsapp') {
+        var text =
+          'Hi TechClick Team,\n' +
+          'Name: ' + name.trim() + '\n' +
+          'Phone: ' + phone.trim() + '\n' +
+          'Email: ' + email.trim() + '\n' +
+          'Course/Track: ' + course + '\n' +
+          'Mode: ' + mode + '\n' +
+          (notes.trim() ? 'Notes: ' + notes.trim() + '\n' : '') +
+          'Please share batch details and fees.';
         var waHref = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
         window.open(waHref, '_blank', 'noopener,noreferrer');
         if (statusEl) statusEl.textContent = 'Opening WhatsApp with your pre-filled enquiry.';
+        return;
       }
+
+      // Direct Cloud Submit -> R2 Recording + Email + ai.techclick.in/admin Dashboard
+      var submitBtn = form.querySelector('button[data-channel="api"]');
+      if (submitBtn) submitBtn.disabled = true;
+      if (statusEl) statusEl.textContent = 'Submitting your enquiry' + (recordedBlob || (recFileInput && recFileInput.files && recFileInput.files[0]) ? ' & uploading recording...' : '...');
+
+      var fd = new FormData();
+      fd.append('name', name.trim());
+      fd.append('phone', phone.trim());
+      fd.append('email', email.trim());
+      fd.append('course', course);
+      fd.append('mode', mode);
+      fd.append('notes', notes.trim());
+      fd.append('page', window.location.pathname || '/');
+      if (recordedBlob) {
+        fd.append('recording', recordedBlob, 'voice-note.webm');
+      } else if (recFileInput && recFileInput.files && recFileInput.files[0]) {
+        fd.append('recording', recFileInput.files[0]);
+      }
+
+      fetch('/api/submit-enquiry', { method: 'POST', body: fd })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+        .then(function (res) {
+          if (submitBtn) submitBtn.disabled = false;
+          if (!res.ok || !res.data.ok) {
+            if (statusEl) statusEl.textContent = 'Error: ' + (res.data && res.data.error ? res.data.error : 'Could not submit right now. Please try WhatsApp.');
+            return;
+          }
+          var ref = String(res.data.ticketId || '').slice(0, 8);
+          if (statusEl) {
+            statusEl.textContent = '✓ Submitted! Reference #' + ref + (res.data.hasRecording ? ' (Recording saved securely).' : '.') + ' Confirmation sent to your email and TechClick desk.';
+          }
+          form.reset();
+          clearRecording();
+        })
+        .catch(function () {
+          if (submitBtn) submitBtn.disabled = false;
+          if (statusEl) statusEl.textContent = 'Network error while submitting. Please retry or click Send via WhatsApp.';
+        });
     });
   });
 })();

@@ -376,10 +376,10 @@ export function renderEnquiryForm({ id = 'training-enquiry-form', defaultCourse 
   return `
 <form id="${esc(id)}" class="card" data-enquiry-form novalidate>
   <div class="card-meta">
-    <h3 style="margin:0;">Training &amp; Fees Enquiry</h3>
+    <h3 style="margin:0;">Training Enquiry &amp; Voice Recording</h3>
     <span class="badge">${esc(SITE.feesLabel)}</span>
   </div>
-  <p style="font-size:0.88rem;margin-bottom:4px;">Submit to open a pre-filled WhatsApp message or email directly to our Lucknow training desk. No payment gateway, no spam.</p>
+  <p style="font-size:0.86rem;margin-bottom:4px;">Submit directly with an optional voice note or audio/video recording — routed immediately to our TechClick email &amp; admin desk, or open WhatsApp.</p>
   <div class="hp-field" aria-hidden="true">
     <label for="${esc(id)}-website">Leave blank</label>
     <input id="${esc(id)}-website" name="website" type="text" tabindex="-1" autocomplete="off" />
@@ -424,13 +424,26 @@ export function renderEnquiryForm({ id = 'training-enquiry-form', defaultCourse 
   </div>
   <div class="field">
     <label for="${esc(id)}-notes">Your Background / Questions</label>
-    <textarea id="${esc(id)}-notes" name="notes" rows="3" placeholder="Tell us your current role (e.g., Network Engineer, SOC Analyst, Dev, GRC) and target certification..."></textarea>
+    <textarea id="${esc(id)}-notes" name="notes" rows="3" placeholder="Tell us your current role (e.g., Office, Excel, Network/SOC, Infra/Cloud, Business Owner) and what you want to learn or automate..."></textarea>
+  </div>
+  <div class="field" style="padding:12px 14px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-elevated);" data-rec-box>
+    <label style="margin-bottom:4px;">🎙 Attach Voice Note or Recording (Optional · Max 15 MB)</label>
+    <div class="btn-row" style="gap:8px;">
+      <button class="btn btn-secondary btn-sm" type="button" data-rec-toggle>🎙 Record Voice Note</button>
+      <span class="mono" data-rec-timer style="font-size:0.78rem;color:var(--cyan-light);"></span>
+      <button class="btn btn-secondary btn-sm" type="button" data-rec-clear style="display:none;">✕ Clear</button>
+    </div>
+    <audio controls data-rec-preview style="display:none;width:100%;margin-top:8px;height:36px;"></audio>
+    <div style="margin-top:8px;">
+      <label for="${esc(id)}-file" style="font-size:0.78rem;font-weight:500;color:var(--text-muted);display:block;margin-bottom:4px;">Or upload an existing audio/video recording (MP3, WAV, M4A, WEBM, MP4):</label>
+      <input id="${esc(id)}-file" name="recording" type="file" accept="audio/*,video/mp4,video/webm" data-rec-file style="font-size:0.82rem;padding:6px;" />
+    </div>
   </div>
   <div class="btn-row">
+    <button class="btn btn-primary" type="submit" data-channel="api">Submit Enquiry &amp; Recording</button>
     <button class="btn btn-whatsapp" type="submit" data-channel="whatsapp">Send via WhatsApp</button>
-    <button class="btn btn-secondary" type="submit" data-channel="email">Send via Email</button>
   </div>
-  <p data-form-status role="status" aria-live="polite" style="font-size:0.84rem;margin:0;min-height:1.2em;"></p>
+  <p data-form-status role="status" aria-live="polite" style="font-size:0.84rem;margin:0;min-height:1.2em;color:var(--cyan-light);"></p>
 </form>`;
 }
 
@@ -493,7 +506,7 @@ export function renderDocument({
   </main>
   ${renderFooter()}
   ${renderFloatingWhatsApp()}
-  <script defer src="/assets/app.js"></script>
+  <script defer src="/assets/app.js?v=20261215e"></script>
   <script defer src="/assets/ai-bg.js?v=20261215c"></script>
   <script defer src="/assets/ai-chat.js?v=20261215c"></script>
   ${extraScripts.map((src) => `<script defer src="${src}"></script>`).join('\n  ')}
