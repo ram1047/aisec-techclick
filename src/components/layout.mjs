@@ -29,7 +29,7 @@ export function renderHeader(currentPath = '/') {
 
   const moreLinks = MORE_NAV.map(
     (item) =>
-      `<a class="nav-link" href="${item.href}"${isCurrent(item.href) ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`
+      `<a class="nav-link" role="menuitem" href="${item.href}"${isCurrent(item.href) ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`
   ).join('');
 
   const mobileLinks = ALL_NAV.map(
@@ -492,7 +492,7 @@ export function renderDocument({
   <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin />
   <script>(function(){try{var t=localStorage.getItem('aisec-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="/assets/design-system.css?v=20261215c" />
+  <link rel="stylesheet" href="/assets/design-system.css?v=20261215d" />
   <script type="application/ld+json">${JSON.stringify(schemas)}</script>
   <script defer src="${SITE.statsScript}"></script>
 </head>
@@ -506,7 +506,7 @@ export function renderDocument({
   </main>
   ${renderFooter()}
   ${renderFloatingWhatsApp()}
-  <script defer src="/assets/app.js?v=20261215e"></script>
+  <script defer src="/assets/app.js?v=20261215f"></script>
   <script defer src="/assets/ai-bg.js?v=20261215c"></script>
   <script defer src="/assets/ai-chat.js?v=20261215c"></script>
   ${extraScripts.map((src) => `<script defer src="${src}"></script>`).join('\n  ')}

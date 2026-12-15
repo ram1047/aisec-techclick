@@ -24,19 +24,33 @@
   }
 
   // 2. Desktop "More" Dropdown
-  document.querySelectorAll('[data-dropdown]').forEach(function (dd) {
+  var dropdowns = Array.prototype.slice.call(document.querySelectorAll('[data-dropdown]'));
+  function closeDropdown(dd) {
+    dd.setAttribute('data-open', 'false');
+    var b = dd.querySelector('[data-dropdown-toggle]');
+    if (b) b.setAttribute('aria-expanded', 'false');
+  }
+  dropdowns.forEach(function (dd) {
     var btn = dd.querySelector('[data-dropdown-toggle]');
     if (!btn) return;
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
       var open = dd.getAttribute('data-open') === 'true';
+      dropdowns.forEach(function (other) {
+        if (other !== dd) closeDropdown(other);
+      });
       dd.setAttribute('data-open', open ? 'false' : 'true');
       btn.setAttribute('aria-expanded', open ? 'false' : 'true');
     });
     document.addEventListener('click', function (e) {
       if (!dd.contains(e.target)) {
-        dd.setAttribute('data-open', 'false');
-        btn.setAttribute('aria-expanded', 'false');
+        closeDropdown(dd);
+      }
+    });
+    dd.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && dd.getAttribute('data-open') === 'true') {
+        closeDropdown(dd);
+        btn.focus();
       }
     });
   });
