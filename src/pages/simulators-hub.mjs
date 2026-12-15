@@ -170,7 +170,7 @@ export function buildSimulatorDetailPage(sim) {
     canonicalPath: `/simulators/${sim.slug}/`,
     currentPath: '/simulators/',
     bodyHtml,
-    extraScripts: ['/assets/simulators-v2.js?v=20261215'],
+    extraScripts: ['/assets/simulators-v2.js?v=20261215d'],
     jsonLd: [
       breadcrumbJsonLd(crumbs),
       {

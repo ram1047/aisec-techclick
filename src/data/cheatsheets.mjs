@@ -105,6 +105,15 @@ export const CHEATSHEETS = [
           'CAB Change + Rollback: "Draft a change plan for migrating VLAN 20 gateway to a new firewall interface: Pre-checks, Step-by-Step execution, Verification, and 5-minute Rollback."',
         ],
       },
+      {
+        heading: 'Claude & ChatGPT Study Templates for Network & Cyber Students',
+        items: [
+          'Concept + Analogy (ChatGPT/Claude): "Act as a CCIE & Senior Security Mentor. Teach me [BGP Path Selection / Zero Trust / TLS 1.3] using a real Indian enterprise analogy, packet-flow steps, 3 common misconfigurations, and 5 interview Q&As."',
+          'Lab Topology Builder (Claude): "Design a safe EVE-NG / GNS3 lab for [Palo Alto HA + IPSec + OSPF]. Output: IP addressing table, step-by-step config commands, verification show commands, and 3 intentional faults for me to troubleshoot."',
+          'Mock Interview Coach (ChatGPT Voice/Text): "Interview me for a [Network Security / SOC L1-L2] role. Ask ONE scenario question at a time, wait for my answer, grade it /10, point out missing technical depth, and give a strong model answer."',
+          'Long Log / RFC / Config Review (Claude): "Review this sanitised config/log. Do NOT guess — cite exact lines showing the root cause, rank fixes by safety, and write a 5-line RCA summary."',
+        ],
+      },
     ],
   },
   {

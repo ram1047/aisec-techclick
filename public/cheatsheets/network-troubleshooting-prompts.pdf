@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique >>
 endobj
 6 0 obj
-<< /Length 2923 >>
+<< /Length 4622 >>
 stream
 0.031 0.055 0.141 rg 0 778 595 64 re f
 1 1 1 rg 455 793 112 32 re f
@@ -42,8 +42,22 @@ stream
 0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 505.5 Td (firewall interface: Pre-checks, Step-by-Step execution, Verification, and 5-minute) Tj ET
 0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 492 Td (Rollback.") Tj ET
 0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 478.5 Td () Tj ET
-0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 465 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
-0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 451 Td (Interactive Simulator: https://aisec.techclick.in/simulators/firewall-rule-risk-checker/) Tj ET
+0.114 0.306 0.847 rg BT /F2 11 Tf 36 459 Td (Claude & ChatGPT Study Templates for Network & Cyber Students) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 443 Td (- Concept + Analogy \(ChatGPT/Claude\): "Act as a CCIE & Senior Security Mentor. Teach) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 429.5 Td (me [BGP Path Selection / Zero Trust / TLS 1.3] using a real Indian enterprise analogy,) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 416 Td (packet-flow steps, 3 common misconfigurations, and 5 interview Q&As.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 402.5 Td (- Lab Topology Builder \(Claude\): "Design a safe EVE-NG / GNS3 lab for [Palo Alto HA +) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 389 Td (IPSec + OSPF]. Output: IP addressing table, step-by-step config commands, verification) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 375.5 Td (show commands, and 3 intentional faults for me to troubleshoot.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 362 Td (- Mock Interview Coach \(ChatGPT Voice/Text\): "Interview me for a [Network Security /) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 348.5 Td (SOC L1-L2] role. Ask ONE scenario question at a time, wait for my answer, grade it) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 335 Td (/10, point out missing technical depth, and give a strong model answer.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 321.5 Td (- Long Log / RFC / Config Review \(Claude\): "Review this sanitised config/log. Do NOT) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 308 Td (guess - cite exact lines showing the root cause, rank fixes by safety, and write a) Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 294.5 Td (5-line RCA summary.") Tj ET
+0.18 0.23 0.31 rg BT /F1 9.2 Tf 40 281 Td () Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 267.5 Td (Related Course: https://aisec.techclick.in/courses/ai-for-network-security-operations/) Tj ET
+0.06 0.09 0.16 rg BT /F2 9.5 Tf 36 253.5 Td (Interactive Simulator: https://aisec.techclick.in/simulators/firewall-rule-risk-checker/) Tj ET
 0.88 0.91 0.95 rg 0 0 595 36 re f
 0.20 0.25 0.33 rg BT /F1 8.5 Tf 36 15 Td (TechClick | aisec.techclick.in | WhatsApp: +91-92772-29456 | support@techclick.in | Page 1/1) Tj ET
 endstream
@@ -60,9 +74,9 @@ xref
 0000000185 00000 n 
 0000000260 00000 n 
 0000000342 00000 n 
-0000003317 00000 n 
+0000005016 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-3463
+5162
 %%EOF
