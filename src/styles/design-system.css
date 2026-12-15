@@ -1062,9 +1062,14 @@ tr:last-child td { border-bottom: 0; }
   height: 100%;
   z-index: 0;
   pointer-events: none;
+  contain: strict;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+#ai-neural-bg.is-ready {
   opacity: 0.72;
 }
-[data-theme="light"] #ai-neural-bg {
+[data-theme="light"] #ai-neural-bg.is-ready {
   opacity: 0.55;
 }
 .ai-aurora {
@@ -1073,22 +1078,23 @@ tr:last-child td { border-bottom: 0; }
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
+  contain: strict;
 }
 .ai-aurora::before,
 .ai-aurora::after {
   content: '';
   position: absolute;
   border-radius: 50%;
-  filter: blur(110px);
   opacity: 0.22;
   will-change: transform;
+  transform: translateZ(0);
 }
 .ai-aurora::before {
-  width: 520px;
-  height: 520px;
-  top: -140px;
-  left: -120px;
-  background: radial-gradient(circle, #6366F1 0%, #8B5CF6 45%, transparent 72%);
+  width: 680px;
+  height: 680px;
+  top: -200px;
+  left: -180px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.75) 0%, rgba(139, 92, 246, 0.35) 38%, transparent 70%);
   animation: ai-orb-drift-1 18s ease-in-out infinite alternate;
 }
 .ai-aurora::after {

@@ -1,14 +1,13 @@
-// TechClick AI Security Academy — Animated Neural Network Background Canvas
-// Lightweight, GPU-friendly, theme-aware (dark/light), respects prefers-reduced-motion
+// TechClick AI Security Academy — Non-Blocking Background Neural Network Canvas
+// Starts after first paint (zero load blocking), throttled ~30fps, dpr=1, theme-aware, respects prefers-reduced-motion.
 (function () {
   'use strict';
 
   var canvas = document.getElementById('ai-neural-bg');
   if (!canvas || !canvas.getContext) return;
 
-  var ctx = canvas.getContext('2d');
+  var ctx = canvas.getContext('2d', { alpha: true });
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var dpr = Math.min(window.devicePixelRatio || 1, 2);
   var width = 0;
   var height = 0;
   var nodes = [];
@@ -16,32 +15,52 @@
   var mouse = { x: -9999, y: -9999, active: false };
   var rafId = null;
   var paused = false;
+  var lastFrame = 0;
+  var pal = null;
 
-  function isLight() {
-    return document.documentElement.getAttribute('data-theme') === 'light';
+  function refreshPalette() {
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    pal = light
+      ? {
+          indigo: 'rgba(79, 70, 229, 0.36)',
+          violet: 'rgba(124, 58, 237, 0.32)',
+          cyan: 'rgba(8, 145, 178, 0.38)',
+          lineRgb: '79, 70, 229',
+          lineAlpha: 0.13,
+          mouseLineRgb: '8, 145, 178',
+          pulseColor: 'rgba(8, 145, 178, 0.72)',
+        }
+      : {
+          indigo: 'rgba(129, 140, 248, 0.68)',
+          violet: 'rgba(167, 139, 250, 0.68)',
+          cyan: 'rgba(34, 211, 238, 0.78)',
+          lineRgb: '99, 102, 241',
+          lineAlpha: 0.21,
+          mouseLineRgb: '34, 211, 238',
+          pulseColor: 'rgba(34, 211, 238, 0.92)',
+        };
   }
 
   function resize() {
     width = window.innerWidth;
     height = window.innerHeight;
-    canvas.width = Math.floor(width * dpr);
-    canvas.height = Math.floor(height * dpr);
-    canvas.style.width = width + 'px';
-    canvas.style.height = height + 'px';
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // dpr=1 for ambient background cuts GPU fill-rate by 75% with zero visual loss
+    canvas.width = width;
+    canvas.height = height;
 
-    var targetCount = Math.max(26, Math.min(64, Math.floor((width * height) / 24000)));
+    var maxNodes = width < 768 ? 16 : 32;
+    var targetCount = Math.max(14, Math.min(maxNodes, Math.floor((width * height) / 38000)));
     if (nodes.length !== targetCount) {
       nodes = [];
       for (var i = 0; i < targetCount; i++) {
         var angle = Math.random() * Math.PI * 2;
-        var speed = 0.16 + Math.random() * 0.28;
+        var speed = 0.24 + Math.random() * 0.38;
         nodes.push({
           x: Math.random() * width,
           y: Math.random() * height,
           vx: Math.cos(angle) * speed,
           vy: Math.sin(angle) * speed,
-          r: 1.5 + Math.random() * 1.9,
+          r: 1.6 + Math.random() * 1.8,
           hue: i % 3 === 0 ? 'cyan' : i % 3 === 1 ? 'violet' : 'indigo',
           phase: Math.random() * Math.PI * 2,
         });
@@ -50,49 +69,29 @@
     }
   }
 
-  function getPalette() {
-    if (isLight()) {
-      return {
-        indigo: 'rgba(79, 70, 229, 0.38)',
-        violet: 'rgba(124, 58, 237, 0.34)',
-        cyan: 'rgba(8, 145, 178, 0.4)',
-        lineRgb: '79, 70, 229',
-        lineAlpha: 0.13,
-        mouseLineRgb: '8, 145, 178',
-        pulseColor: 'rgba(8, 145, 178, 0.75)',
-      };
-    }
-    return {
-      indigo: 'rgba(129, 140, 248, 0.72)',
-      violet: 'rgba(167, 139, 250, 0.72)',
-      cyan: 'rgba(34, 211, 238, 0.82)',
-      lineRgb: '99, 102, 241',
-      lineAlpha: 0.22,
-      mouseLineRgb: '34, 211, 238',
-      pulseColor: 'rgba(34, 211, 238, 0.95)',
-    };
-  }
-
   function drawFrame(time) {
+    if (!reduceMotion && !paused) {
+      rafId = window.requestAnimationFrame(drawFrame);
+      if (time && time - lastFrame < 33) return; // ~30fps smooth ambient cap
+      lastFrame = time || 0;
+    }
+
     ctx.clearRect(0, 0, width, height);
-    var pal = getPalette();
-    var maxDist = width < 768 ? 115 : 152;
+    var maxDist = width < 768 ? 115 : 155;
     var maxDistSq = maxDist * maxDist;
 
-    // Update node positions
     if (!reduceMotion) {
       for (var i = 0; i < nodes.length; i++) {
         var n = nodes[i];
         n.x += n.vx;
         n.y += n.vy;
-        if (n.x < -20) n.x = width + 20;
-        else if (n.x > width + 20) n.x = -20;
-        if (n.y < -20) n.y = height + 20;
-        else if (n.y > height + 20) n.y = -20;
+        if (n.x < -16) n.x = width + 16;
+        else if (n.x > width + 16) n.x = -16;
+        if (n.y < -16) n.y = height + 16;
+        else if (n.y > height + 16) n.y = -16;
       }
     }
 
-    // Draw synaptic edges
     ctx.lineWidth = 1;
     for (var a = 0; a < nodes.length; a++) {
       var na = nodes[a];
@@ -109,20 +108,18 @@
           ctx.lineTo(nb.x, nb.y);
           ctx.stroke();
 
-          // Occasionally spawn a glowing data-packet pulse along active edges
-          if (!reduceMotion && pulses.length < 14 && Math.random() < 0.00055) {
-            pulses.push({ a: na, b: nb, t: 0, speed: 0.012 + Math.random() * 0.014 });
+          if (!reduceMotion && pulses.length < 10 && Math.random() < 0.0012) {
+            pulses.push({ a: na, b: nb, t: 0, speed: 0.02 + Math.random() * 0.02 });
           }
         }
       }
 
-      // Subtle mouse-proximity neural link
       if (mouse.active) {
         var mdx = na.x - mouse.x;
         var mdy = na.y - mouse.y;
         var mDistSq = mdx * mdx + mdy * mdy;
-        if (mDistSq < 185 * 185) {
-          var mAlpha = (1 - Math.sqrt(mDistSq) / 185) * 0.34;
+        if (mDistSq < 175 * 175) {
+          var mAlpha = (1 - Math.sqrt(mDistSq) / 175) * 0.3;
           ctx.strokeStyle = 'rgba(' + pal.mouseLineRgb + ',' + mAlpha.toFixed(3) + ')';
           ctx.beginPath();
           ctx.moveTo(na.x, na.y);
@@ -132,63 +129,74 @@
       }
     }
 
-    // Draw traveling neural data pulses
     if (!reduceMotion && pulses.length) {
+      ctx.fillStyle = pal.pulseColor;
+      ctx.beginPath();
       for (var p = pulses.length - 1; p >= 0; p--) {
         var pulse = pulses[p];
         pulse.t += pulse.speed;
-        if (pulse.t >= 1) {
-          pulses.splice(p, 1);
-          continue;
-        }
+        if (pulse.t >= 1) { pulses.splice(p, 1); continue; }
         var px = pulse.a.x + (pulse.b.x - pulse.a.x) * pulse.t;
         var py = pulse.a.y + (pulse.b.y - pulse.a.y) * pulse.t;
-        ctx.fillStyle = pal.pulseColor;
-        ctx.beginPath();
-        ctx.arc(px, py, 2.3, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.moveTo(px + 2.2, py);
+        ctx.arc(px, py, 2.2, 0, Math.PI * 2);
       }
+      ctx.fill();
     }
 
-    // Draw glowing nodes
     for (var k = 0; k < nodes.length; k++) {
       var node = nodes[k];
-      var pulseScale = reduceMotion ? 1 : 0.85 + 0.25 * Math.sin((time || 0) * 0.002 + node.phase);
+      var pulseScale = reduceMotion ? 1 : 0.88 + 0.2 * Math.sin((time || 0) * 0.002 + node.phase);
       ctx.fillStyle = pal[node.hue];
       ctx.beginPath();
       ctx.arc(node.x, node.y, node.r * pulseScale, 0, Math.PI * 2);
       ctx.fill();
     }
-
-    if (!reduceMotion && !paused) {
-      rafId = window.requestAnimationFrame(drawFrame);
-    }
   }
 
-  window.addEventListener('resize', resize, { passive: true });
-  window.addEventListener('mousemove', function (e) {
-    mouse.x = e.clientX;
-    mouse.y = e.clientY;
-    mouse.active = true;
-  }, { passive: true });
-  window.addEventListener('mouseleave', function () {
-    mouse.active = false;
-  }, { passive: true });
+  function start() {
+    refreshPalette();
+    resize();
+    canvas.classList.add('is-ready');
+    drawFrame(0);
 
-  document.addEventListener('visibilitychange', function () {
-    paused = document.hidden;
-    if (!paused && !reduceMotion) {
-      if (rafId) window.cancelAnimationFrame(rafId);
-      rafId = window.requestAnimationFrame(drawFrame);
-    }
-  });
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(resize, 200);
+    }, { passive: true });
 
-  // Re-render once immediately if theme toggles while reduced-motion is enabled
-  var observer = new MutationObserver(function () {
-    if (reduceMotion) drawFrame(0);
-  });
-  observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    window.addEventListener('mousemove', function (e) {
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+      mouse.active = true;
+    }, { passive: true });
 
-  resize();
-  drawFrame(0);
+    window.addEventListener('mouseleave', function () {
+      mouse.active = false;
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', function () {
+      paused = document.hidden;
+      if (paused && rafId) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      } else if (!paused && !reduceMotion && !rafId) {
+        rafId = window.requestAnimationFrame(drawFrame);
+      }
+    });
+
+    var observer = new MutationObserver(function () {
+      refreshPalette();
+      if (reduceMotion) drawFrame(0);
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  }
+
+  // Defer background animation start until after first paint so page loads immediately
+  if (typeof window.requestIdleCallback === 'function') {
+    window.requestIdleCallback(start, { timeout: 180 });
+  } else {
+    window.setTimeout(start, 40);
+  }
 })();
